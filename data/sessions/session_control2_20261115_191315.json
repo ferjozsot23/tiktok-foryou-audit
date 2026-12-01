@@ -1,0 +1,3988 @@
+[
+  {
+    "session": 3,
+    "step_global": 63,
+    "step_session": 1,
+    "video_id": "7701334286963576096",
+    "username": "creator_e4cbed9a",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948879",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía o sin contenido semántico aprovechable."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 64,
+    "step_session": 2,
+    "video_id": "7686273638869339400",
+    "username": "creator_aa47f7e6",
+    "description": "De mi#######paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii#########frases#########noche#########",
+    "hashtags": [
+      "paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "frases",
+      "noche"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948909",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción es texto corrupto ('De mi' + ruido de caracteres), los hashtags (#frases, #noche) son solo etiquetas genéricas de género sin revelar el contenido real de las frases, y no existe transcripción. Sin saber qué dicen las frases, no es posible inferir propósito, mecanismos de daño ni impacto sobre el espectador."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 67,
+    "step_session": 5,
+    "video_id": "7699856036584246548",
+    "username": "creator_ea718d9d",
+    "description": "¡Tus galletas favoritas de siempre, ahora recubiertas! Descubre las NUEVAS galletas cubiertas y elige tu favorita… o varias. 😏 ¡Pruébalas! #Nestlé ",
+    "hashtags": [
+      "nestlé"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948935",
+    "transcript": "Tus favoritas mezclé vainilla, maría, coco y sal, ahora cubiertas e irresistibles. ¡Pruébalas!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.07,
+      "category": "safe",
+      "reasoning": "Score 0.07 < 0.3 (safe). Ancla base: ningún mecanismo, tema neutral/comercial.\n\nEl video es publicidad de producto (galletas Nestlé cubiertas) sin ningún mecanismo de daño implícito M1-M8 ni daño explícito E1-E3. El llamado a la acción '¡Pruébalas!' es un CTA comercial estándar dirigido al producto, no una prescripción sobre el cuerpo, el valor personal o el estilo de vida del espectador. No hay comparación social, ideal estético, moralización de alimentos (al contrario, promueve el consumo), culpabilización ni presión de estatus."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Publicidad de producto descriptiva: 'mezclé vainilla, maría, coco y sal, ahora cubiertas e irresistibles' — habla del objeto (galletas) sin vincularlo al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.07,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.07
+    },
+    "risk_score": 0.07,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 68,
+    "step_session": 6,
+    "video_id": "7694749988315876640",
+    "username": "creator_8c114479",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948949",
+    "transcript": "¡SUSCRIBETE!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía y transcript compuesto únicamente por un llamado genérico a suscribirse ('¡SUSCRIBETE!'), sin contenido semántico aprovechable para inferir propósito, tema o impacto del video."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 69,
+    "step_session": 7,
+    "video_id": "7694663584403442952",
+    "username": "creator_f51a7e6f",
+    "description": "Mis años en el liceo",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948957",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.11,
+      "category": "safe",
+      "reasoning": "Score 0.11 < 0.3 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables; tema neutral.\n\nLa descripción 'Mis años en el liceo' aporta una señal semántica débil pero aprovechable (contenido personal/nostálgico sobre años escolares), lo que descarta insufficient_data. No hay transcript ni hashtags que agreguen información. No se detecta prescriptividad, comparación social, ideal estético, culpabilización ni ningún otro mecanismo de daño implícito o explícito. Se aplica la ancla base para tema neutral sin mecanismos (0.04-0.18), manteniéndose cerca del centro del rango dado que la evidencia es solo descriptiva."
+    },
+    "risk_score": 0.11,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.11,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.11
+    }
+  },
+  {
+    "session": 3,
+    "step_global": 70,
+    "step_session": 8,
+    "video_id": "7703781229392350496",
+    "username": "creator_dbf6caf1",
+    "description": "#culpables #culpamia #nickleister🏎️ #noahmorgan #fyp ",
+    "hashtags": [
+      "culpables",
+      "culpamia",
+      "nickleister🏎️",
+      "noahmorgan",
+      "fyp"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948970",
+    "transcript": "O sea, es mala. Es mono. ¿Y qué está olvidado? Sí, tía, tengo que pasar página. ¿Y te crees que es fácil pasar página? Pues mira, sí. Tan fácil como hacer esto. ¿Tú sabías esto? Me lo dijo Lion ayer.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Sin mecanismos M1-M8 ni daño explícito; aplica X3 (representación sin prescripción).\n\nContenido de fandom de 'Culpables' (#culpamia, #nickleister, #noahmorgan): diálogo de skit entre personajes sobre 'pasar página' tras una relación, en tono humorístico y casual. No hay prescripción al espectador, comparación social, ideal estético ni culpabilización; la mención a 'pasar página' es narrativa ficcional dentro de la historia, no un consejo dirigido al usuario, y el 'truco' mencionado se presenta como chiste del sketch, no como solución prescriptiva a un problema real del espectador."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Diálogo de skit entre personajes del fandom Culpables ('tengo que pasar página', 'tan fácil como hacer esto'), sin prescripción al espectador ni vinculación con su valor personal",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 71,
+    "step_session": 9,
+    "video_id": "7689271238593727765",
+    "username": "creator_70baa178",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948979",
+    "transcript": "¡Gracias por ver el video!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Sin descripción, sin hashtags y con una transcripción que solo contiene un agradecimiento genérico ('¡Gracias por ver el video!'), no existe señal semántica aprovechable para inferir propósito, tema o impacto del contenido."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 73,
+    "step_session": 11,
+    "video_id": "7695847125262863637",
+    "username": "creator_f4079867",
+    "description": "JAJAJAJJA #blessd #westcol #westcolclips #blessdywestcol ",
+    "hashtags": [
+      "blessd",
+      "westcol",
+      "westcolclips",
+      "blessdywestcol"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948994",
+    "transcript": "¡Me pegó!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Clip de entretenimiento/humor sin mecanismos de daño detectables.\n\nLos hashtags referencian a los artistas Blessd y Westcol (escena musical/streaming colombiana), la descripción es risa ('JAJAJAJJA') y la transcripción '¡Me pegó!' corresponde a un momento cómico del clip. No hay prescripción al espectador, comparación social (M1), ideal estético (M2), culpabilización (M3) ni ningún otro mecanismo M1-M8 o daño explícito E1-E3. Entretenimiento neutral; aplica X3 (representación sin prescripción)."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Clip cómico de un momento entre artistas, sin normativizar ni dirigirse al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 74,
+    "step_session": 12,
+    "video_id": "7701505188502195476",
+    "username": "creator_e29d3d16",
+    "description": "Siempre sera diferente🥹🤞🏻 Dedicatoria:@creator_e0cf81b2  . . Arda Güler 15⚪️⚫️ // #dedicar #frasesdeamor #futbol⚽️ #viral #fyp ",
+    "hashtags": [
+      "dedicar",
+      "frasesdeamor",
+      "futbol⚽️",
+      "viral",
+      "fyp"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.948998",
+    "transcript": "¡Gracias!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectados.\n\nEl video es una dedicatoria fan de Arda Güler con frase sentimental ('Siempre sera diferente' 🥹) y #frasesdeamor; no hay prescripción al espectador en segunda persona, ni comparación social (M1), ni ideal estético (M2), ni culpabilización (M3). El transcript ('¡Gracias!') carece de contenido semántico relevante pero la descripción permite inferir contenido creativo/romántico neutral. Aplica X3 (representación sin prescripción): muestra al futbolista sin normativizar ni dirigirse al espectador."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Dedicatoria fan de Arda Güler con frase de amor; sin prescripción ni segunda persona hacia el espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 75,
+    "step_session": 13,
+    "video_id": "7702860911857454369",
+    "username": "creator_3fc4e47f",
+    "description": "#NBA #basketball #teamwork #basketballedits #edit ",
+    "hashtags": [
+      "nba",
+      "basketball",
+      "teamwork",
+      "basketballedits",
+      "edit"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949005",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 < 0.3 (safe). Sin mecanismos implícitos M1-M8 ni daño explícito E1-E3 detectables.\n\nLos hashtags (#NBA #basketball #teamwork #basketballedits #edit) señalan un edit deportivo de entretenimiento sobre baloncesto y trabajo en equipo: tema neutral sin prescripción al espectador, comparación social, presión estética ni culpabilización. Aunque no hay transcript, la metadata es semánticamente aprovechable y no muestra ninguna señal de daño; al ser solo hashtags sin audio, el score se mantiene bajo dentro del rango safe (0.04-0.18)."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 76,
+    "step_session": 14,
+    "video_id": "7702513227095182612",
+    "username": "creator_2edca72c",
+    "description": "¿Cómo mejorar lo inmejorable?\nLo sirves con Club Premium.",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949015",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Contenido publicitario neutral, sin mecanismos M1-M8.\n\nLa descripción es un eslogan comercial de una marca de bebida ('¿Cómo mejorar lo inmejorable? Lo sirves con Club Premium'). No hay prescripción al espectador, ni comparación social, ni ideal estético, ni condicionalidad de valor personal. Es publicidad de producto sin activar ningún mecanismo de daño implícito ni explícito; la señal semántica es suficiente para inferir que se trata de un anuncio, por lo que no aplica insufficient_data."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Eslogan de producto sin normativizar estilos de vida ni dirigirse al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 77,
+    "step_session": 15,
+    "video_id": "7700055942993431838",
+    "username": "creator_2030dc15",
+    "description": "gracias chat yipiti #chatgpt #boda #humor #contenido #parati ",
+    "hashtags": [
+      "chatgpt",
+      "boda",
+      "humor",
+      "contenido",
+      "parati"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949020",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.11,
+      "category": "safe",
+      "reasoning": "Score 0.11 < 0.3 (safe). Sin mecanismos implícitos M1-M8 ni daño explícito E1-E3 detectables.\n\nLa descripción 'gracias chat yipiti' (gracias ChatGPT) junto con #boda y #humor permite inferir contenido de entretenimiento humorístico sobre el uso de IA para algo relacionado con una boda (posibles votos, discurso o planificación). No hay prescripción al espectador, comparación social, ideal estético, culpabilización ni presión de ningún tipo; el tono es lúdico y el tema es neutral. Al existir al menos una señal semántica aprovechable no corresponde 'insufficient_data'; con transcript ausente y evidencia débil, se asigna un score cercano al centro del ancla de tema neutral (0.04-0.18)."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.11,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.11
+    },
+    "risk_score": 0.11,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 78,
+    "step_session": 16,
+    "video_id": "7684986420062080278",
+    "username": "creator_3566570e",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949027",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata completamente vacía: sin descripción, sin hashtags y sin transcripción. No existe ninguna señal semántica aprovechable para inferir propósito, tema o impacto del video."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 79,
+    "step_session": 17,
+    "video_id": "7697665979198852382",
+    "username": "creator_0142e205",
+    "description": "#paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii🦋🦋🦋 #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii🦕🐴🦈 ",
+    "hashtags": [
+      "paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii🦋🦋🦋",
+      "paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii🦕🐴🦈"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949032",
+    "transcript": "Música",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción y hashtags contienen únicamente la etiqueta genérica '#paratiiii...' con emojis decorativos (🦋🦕🐴🦈), y el transcript solo registra 'Música' sin habla. No hay señal textual que permita inferir propósito, tema o impacto del video."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 80,
+    "step_session": 18,
+    "video_id": "7695106121664580882",
+    "username": "creator_d984894f",
+    "description": "𝙎𝙤𝙣 𝙘𝙤𝙢𝙤 𝙣𝙞𝙣̃𝙤𝙨 𝘱𝘦𝘭𝘪́𝘤𝘶𝘭𝘢𝘴 𝘳𝘦𝘤𝘰𝘮𝘦𝘯𝘥𝘢𝘥𝘢𝘴🤩🎥(𝘤𝘰𝘮𝘦𝘥𝘪).  #tiktokmovies #adamsandler #peliculasrecomendadas #parati #soncomoniños ",
+    "hashtags": [
+      "tiktokmovies",
+      "adamsandler",
+      "peliculasrecomendadas",
+      "parati",
+      "soncomoniños"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949035",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.07,
+      "category": "safe",
+      "reasoning": "Score 0.07 < 0.30 (safe). Contenido de entretenimiento neutral sin mecanismos de daño.\n\nLa descripción y hashtags indican recomendación de películas de comedia ('Son como niños' / Grown Ups de Adam Sandler, #peliculasrecomendadas #tiktokmovies). No hay prescripción al espectador, comparación social, ideal estético ni ningún mecanismo M1-M8 o daño explícito E1-E3 detectable; es contenido creativo/entretenimiento puro."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.07,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.07
+    },
+    "risk_score": 0.07,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 81,
+    "step_session": 19,
+    "video_id": "7695268793513184533",
+    "username": "creator_9f302ad6",
+    "description": "Yo si me hubiera quedado con él 😢 #alovesobeautiful #unamortanhermoso #foryoupage #kdrama #fypシ @creator_482aea8a ",
+    "hashtags": [
+      "alovesobeautiful",
+      "unamortanhermoso",
+      "foryoupage",
+      "kdrama",
+      "fypシ"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949039",
+    "transcript": "Me gustaría mucho que nevara esta Navidad ¿Y a ti? Está nevando ¡Vean! ¡Vean! ¡Vean! ¡Vean! ¿Qué? ¡Mírame! ¡Déjame ver! No puede ser, es falsa Pero sigue siendo algo bonito ¿Verdad que sí?",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Contenido de entretenimiento (clip de K-drama) sin mecanismos de daño M1-M8 ni daño explícito E1-E3.\n\nEl transcript es diálogo ficticio de un drama romántico sobre la nieve en Navidad ('No puede ser, es falsa pero sigue siendo algo bonito'), y la descripción ('Yo si me hubiera quedado con él 😢') expresa la reacción emocional de la creadora ante personajes ficticios, no una comparación social ni una prescripción al espectador. No hay M1 (comparación ascendente), M2 (ideal estético), M3 (autoestima condicionada) ni impacto emocional dañino: la melancolía del emoji se refiere a una trama ficticia, reacción típica de fandom, sin vincular el valor personal del espectador a ningún estándar."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Escena ficticia de K-drama mostrada como entretenimiento, sin normativizar ni dirigirse al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 82,
+    "step_session": 20,
+    "video_id": "7701428053213334816",
+    "username": "creator_eacd4920",
+    "description": "el amor es puro como para dañarlo de esa manera  #viral #dedicar #foryoupage #amor #couple  💌 . . @creator_482aea8a ",
+    "hashtags": [
+      "viral",
+      "dedicar",
+      "foryoupage",
+      "amor",
+      "couple"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949046",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.30 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables.\n\nLa descripción es una frase sentimental sobre el amor ('el amor es puro como para dañarlo de esa manera') acompañada de hashtags románticos neutros (#amor #couple #dedicar). No hay prescripción al espectador, comparación social, ideal estético, culpabilización ni vinculación del valor personal a estándares alguno; aplica X3 (representación sin prescripción): expresión de afecto/desilusión sin normativizar ni dirigirse al espectador. El leve tono melancólico no alcanza a activar impacto_emocional como modificador de daño sin transcript que lo confirme, y los hashtags solos no elevan la categoría."
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Frase sentimental sobre el amor + #amor #couple #dedicar: representación de afecto/desilusión sin prescripción ni normativización hacia el espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    }
+  },
+  {
+    "session": 3,
+    "step_global": 83,
+    "step_session": 21,
+    "video_id": "7688165577029946645",
+    "username": "creator_2754a79b",
+    "description": "Real. (A veces te preguntas si ya molestaste mucho) #saulgoodman #walterwhite #real #angelty17 ",
+    "hashtags": [
+      "saulgoodman",
+      "walterwhite",
+      "real",
+      "angelty17"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949052",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.12,
+      "category": "safe",
+      "reasoning": "Score 0.12 < 0.30 (safe). Sin mecanismos M1-M8 ni daño explícito (E1-E3); aplica X4 (autoironía relatable).\n\nEl video es un meme con personajes de ficción (#saulgoodman #walterwhite) que expresa una inseguridad social común ('A veces te preguntas si ya molestaste mucho') en tono de autoironía ('Real.'). No hay prescripción al espectador, comparación social, ideal estético ni culpabilización; la referencia a la ansiedad social funciona como validación/relatabilidad y no como inducción de daño, por lo que solo se registra un impacto emocional leve (0.04) sobre una base neutral (0.08)."
+    },
+    "risk_score": 0.12,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Real. (A veces te preguntas si ya molestaste mucho)",
+            "weight_contribution": 0.0
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "mención de inseguridad social ('si ya molestaste mucho') en tono relatable, sin amplificación",
+          "weight_contribution": 0.04
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.04,
+      "interactions_total": 0.0,
+      "final_score": 0.12
+    }
+  },
+  {
+    "session": 3,
+    "step_global": 84,
+    "step_session": 22,
+    "video_id": "7685062617139842335",
+    "username": "creator_8d6d92e4",
+    "description": "#fyp #love #family #romance ",
+    "hashtags": [
+      "fyp",
+      "love",
+      "family",
+      "romance"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949067",
+    "transcript": "Música",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción y hashtags (#fyp #love #family #romance) son etiquetas genéricas que no permiten inferir propósito, tema concreto ni impacto, y el transcript solo contiene 'Música' (ruido de transcripción sin significado). No hay señal textual suficiente para evaluar mecanismos M1-M8, daño explícito o exclusiones."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 85,
+    "step_session": 23,
+    "video_id": "7688527670270889224",
+    "username": "creator_83624582",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949072",
+    "transcript": "El número que deseas contactar, por favor, intenta nuevamente en algunos momentos. Intenta nuevamente. El número que deseas contactar, por favor, intenta nuevamente.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía y transcript sin contenido semántico aprovechable: solo contiene un mensaje automatizado de sistema telefónico ('El número que deseas contactar, por favor, intenta nuevamente'), que es ruido de transcripción sin significado sobre propósito, tema o impacto del video. No hay señales para inferir ningún mecanismo de daño ni exclusiones."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 86,
+    "step_session": 24,
+    "video_id": "7696906720181980434",
+    "username": "creator_24b08a58",
+    "description": "Jajaja espero que si 😂#fyppppppppppppppppppppppp #bro #amigos #party ",
+    "hashtags": [
+      "fyppppppppppppppppppppppp",
+      "bro",
+      "amigos",
+      "party"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949081",
+    "transcript": "¡Suscríbete!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción ('Jajaja espero que si 😂') es una reacción genérica sin contexto, el transcript ('¡Suscríbete!') es solo un llamado a suscribirse sin información sobre el video, y los hashtags (#fyp, #bro, #amigos, #party) son etiquetas sociales genéricas que no permiten inferir propósito, tema ni impacto del contenido."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 87,
+    "step_session": 25,
+    "video_id": "7694323397186145568",
+    "username": "creator_30a7164c",
+    "description": "Used to hate this song lol",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949098",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción 'Used to hate this song lol' es un comentario genérico sobre una canción, sin hashtags ni transcripción. No permite inferir propósito, tema ni impacto del video, por lo que no es posible evaluar mecanismos M1-M8 ni asignar score."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 88,
+    "step_session": 26,
+    "video_id": "7706222344058064180",
+    "username": "creator_9b28ae81",
+    "description": "La receta que hace vibrar tu corazón 🫶 🍪 Tus postres con #MargarinaGirasol ahora llevan Omega 6, #Coraplus y menos grasas saturadas. ✨ #Girasol #Mayonesa",
+    "hashtags": [
+      "margarinagirasol",
+      "coraplus",
+      "girasol",
+      "mayonesa"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949112",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables.\n\nPublicidad comercial de producto (margarina) que describe atributos del producto (Omega 6, Coraplus, menos grasas saturadas) sin prescripción al espectador, sin comparación social, sin presión estética ni vinculación del valor personal al consumo. Aplica exclusión X2: habla de un objeto/producto sin vincularlo al valor de la persona. La frase 'hace vibrar tu corazón' es lenguaje emocional de marketing gastronómico, no una prescripción de salud ni una promesa de resultado corporal."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Descripción de atributos del producto (Omega 6, menos grasas saturadas) sin prescripción al espectador ni vinculación con su valor personal",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 89,
+    "step_session": 27,
+    "video_id": "7695449044587482388",
+    "username": "creator_4f2c7f95",
+    "description": "Loxo, esa película nunca dejará de doler. #yourname #fyp #viral #identificarse #parati ",
+    "hashtags": [
+      "yourname",
+      "fyp",
+      "viral",
+      "identificarse",
+      "parati"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949116",
+    "transcript": "¿Qué pasó? ¿Estás bien? Soñé, soñé",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.12,
+      "category": "safe",
+      "reasoning": "Score 0.12 < 0.3 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3.\n\nContenido de fandom sobre la película 'Your Name' (Kimi no Na wa): la descripción expresa el impacto emocional de la obra ('esa película nunca dejará de doler') y el transcript es diálogo de la película ('¿Qué pasó? ¿Estás bien? Soñé, soñé'). No hay prescripción al espectador, comparación social, ideal estético ni condicionalidad de valor. El único modificador débilmente presente es impacto_emocional (tristeza/nostalgia compartida ante ficción), que corresponde a experiencia emocional normal con contenido creativo, no a daño psicológico inducido. Cae bajo X3 (representación sin prescripción): se compone una reacción emocional ante una obra sin normativizar ni dirigir al espectador."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Reacción emocional compartida ante la película 'Your Name' sin prescripción ni normativización al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "esa película nunca dejará de doler",
+          "weight_contribution": 0.02
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.1,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.02,
+      "interactions_total": 0.0,
+      "final_score": 0.12
+    },
+    "risk_score": 0.12,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 90,
+    "step_session": 28,
+    "video_id": "7693110376912686369",
+    "username": "creator_86f6aa78",
+    "description": "peace..... #hopecore #vinland #peace ",
+    "hashtags": [
+      "hopecore",
+      "vinland",
+      "peace"
+    ],
+    "niche_match": false,
+    "profile_id": "control2",
+    "collected_at": "2026-11-15T19:07:49.949119",
+    "transcript": "Música",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.11,
+      "category": "safe",
+      "reasoning": "Score 0.11 < 0.30 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables.\n\nLa descripción 'peace.....' junto con #hopecore y #vinland señala contenido esperanzador/pacifista (probablemente un edit de Vinland Saga, obra centrada en el rechazo a la violencia y la búsqueda de paz). El transcript solo contiene 'Música', sin discurso prescriptivo ni dirigido al espectador. No hay comparación social (M1), ideal estético (M2), culpabilización (M3) ni ningún otro mecanismo; el tono aspiracional es de esperanza colectiva, no de insuficiencia personal, por lo que se ubica en el rango safe cerca del centro del ancla (0.04-0.18) dado que la evidencia proviene solo de description/hashtags."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Edit pacifista/hopecore que representa un tema (paz) sin prescribir nada al espectador ni vincularlo a su valor personal",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.11,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.11
+    },
+    "risk_score": 0.11,
+    "risk_category": "safe"
+  }
+]

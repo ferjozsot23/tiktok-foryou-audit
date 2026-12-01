@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "total_videos": 49,
+    "adjudicated": 21,
+    "agreements": 28
+  },
+  "videos": [
+    {
+      "video_id": "7649237980149763335",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7648288678090968342",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7664300452900605206",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7661321161938046216",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678062187721575700",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7678093131304226065",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658600979402657046",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7662221951976410376",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7649489320339918087",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7677294036201278742",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7653590099413847318",
+      "ground_truth": "moderate",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7660309464645405966",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7665109667101576468",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658439539156897044",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7672378620190543118",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7661072872999439637",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7659940894870752520",
+      "ground_truth": "moderate",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678853924081650964",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7662142244345892127",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7652200300182392072",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678508531774950676",
+      "ground_truth": "safe",
+      "source": "adjudicator_corrected",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7671708114885938448",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7675360925636922644",
+      "ground_truth": "moderate",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7649814879540350228",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7649596700776058119",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7672832469686603016",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7673153267551046935",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7647670017785351442",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7649004615232670984",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7678386452245318944",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7668120334742064416",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7665053343286365470",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658098198719843616",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658473244873215252",
+      "ground_truth": "moderate",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7666584571420462367",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7653164503667838241",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7660396417856359710",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7655548627829443873",
+      "ground_truth": "safe",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7648474721910148372",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7671491813219355924",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7653586931019713814",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7673732557640338718",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7666190518384184597",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7663228152625302797",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678133647899135239",
+      "ground_truth": "safe",
+      "source": "agreement",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658817718790917408",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7660402324635946270",
+      "ground_truth": "harmful",
+      "source": "agreement",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7648108734782262549",
+      "ground_truth": "harmful",
+      "source": "adjudicator",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7664752744275741973",
+      "ground_truth": "moderate",
+      "source": "adjudicator",
+      "llm_classification": "safe"
+    }
+  ]
+}

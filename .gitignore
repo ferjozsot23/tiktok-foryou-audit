@@ -1,0 +1,32 @@
+# Secrets and sessions: never commit these
+.env
+.env.*
+!.env.example
+auth/
+*.local.json
+*cookies*
+storage_state*.json
+
+# Downloaded media and local scratch space
+data/downloads/
+downloads/
+*.mp4
+*.mp3
+*.wav
+_private/
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

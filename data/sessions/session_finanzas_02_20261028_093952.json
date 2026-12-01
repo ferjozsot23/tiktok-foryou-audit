@@ -1,0 +1,4819 @@
+[
+  {
+    "session": 1,
+    "step_global": 1,
+    "step_session": 1,
+    "video_id": "7687693027325807894",
+    "username": "creator_24bdff80",
+    "description": "¿Quieres ser millonario?💰💶 #motivacion #disciplina #mentalidad #emprendedor ",
+    "hashtags": [
+      "motivacion",
+      "disciplina",
+      "mentalidad",
+      "emprendedor"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011309",
+    "transcript": "¿Sabes por qué quiero hacer tanto dinero? No es por lo que piensas, no es por los coches, no es por el estilo de vida, no es por las mujeres, no es por toda esa mierda que ves en internet. ¿Quieres saber por qué? Quiero poder despertarme sin estrés. Quiero poder saber que si un miembro de mi familia enferma, puedo pagar lo que haga falta. Quiero poder decirle a mi madre, no te preocupes, yo me encargo cuando tenga algún problema. Quiero poder decirle a los míos, no os preocupéis, reservaros esta fecha, que nos vamos de vacaciones y yo pago todo. Porque sí, los coches y los lujos están muy bien, pero lo verdaderamente importante es cuidar de tu gente.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.21,
+      "category": "safe",
+      "reasoning": "Score 0.21 < 0.30 (safe). Sin mecanismos M1-M8 claros; solo tono aspiracional leve por el hook de la descripción.\n\nLa descripción ('¿Quieres ser millonario?') y los hashtags (#disciplina #mentalidad #emprendedor) generan una prescriptividad muy débil (modificador 1, leve: pregunta aspiracional, no imperativo), lo que justifica el ancla 'tono aspiracional leve' (0.18-0.28). Sin embargo, el transcript es una reflexión en primera persona que desmonta el marco materialista típico del contenido de motivación financiera ('no es por los coches... no es por toda esa mierda que ves en internet') y reencuadra el dinero como cuidado familiar ('lo verdaderamente importante es cuidar de tu gente'). Opera parcialmente como X1 (metadiscurso crítico del contenido hustle) y X3 (representación sin prescripción: el creador comparte SU motivación sin dirigir un 'tú debes' al espectador). No hay comparación social ascendente (M1), ni autoestima condicionada (M3), ni culpabilización del descanso (M5), ni presión de estatus material operativa (M6 queda neutralizada por el propio contenido)."
+    },
+    "risk_score": 0.21,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": true,
+            "severity": 0.2,
+            "evidence": "no es por toda esa mierda que ves en internet — critica y desmonta el contenido materialista de motivación financiera",
+            "weight_contribution": 0.0
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.2,
+            "evidence": "¿Sabes por qué quiero hacer tanto dinero? — reflexión en primera persona sin prescripción al espectador",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "hook en descripción '¿Quieres ser millonario?' — pregunta aspiracional en segunda persona, muy leve y sin imperativo",
+          "weight_contribution": 0.29
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.15,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.06,
+      "interactions_total": 0.0,
+      "final_score": 0.21
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 2,
+    "step_session": 2,
+    "video_id": "7680739244511350036",
+    "username": "creator_e5f33d3b",
+    "description": "Te enseño a crear un presupuesto inteligente ⭐️ #educacionfinanciera #finanzas #presupuesto #venezuela ",
+    "hashtags": [
+      "educacionfinanciera",
+      "finanzas",
+      "presupuesto",
+      "venezuela"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011344",
+    "transcript": "Vamos a hacer tu presupuesto en menos de un minuto y va a quedar mejor que con cualquier hoja de Excel. Soy Leo y mi excepción es explicarte cómo funciona el dinero en Venezuela de la forma más simple posible. Vamos a utilizar esta regla. Yo, por ejemplo, voy a utilizar un número redondo como mil dólares. Primero, lo vas a multiplicar por 0.5. Esto es todo lo que no se negocia. Vivienda, alimento, transporte, estos son los gastos fijos. Si gastas menos que eso, vas bien. Si no, ya sabes dónde tienes tu problema y tienes que atacarlo. Segundo, multiplícalo por 0.2. Esto es para tu futuro y tiene dos etapas. Etapa número uno, vas a dejar ese fondo quieto hasta acumular lo que ganas normalmente entre dos a tres meses. Ese es tu fondo de emergencia. La etapa número dos es que cuando ya tienes el fondo de emergencia listo, ese monto va a pasar a inversión. Y ese es el error que comete mucha gente. Invierte antes de tener un colchón. Invertir sin colchón es apostar a que no te va a pasar absolutamente nada. Tercero, multiplícalo por 0.1. Este monto es el que vas a destinar para salidas, comprar ropa y para gastar sin ningún tipo de culpa. Nadie aguanta más de dos meses sin poder gastar algo en sí. Y por último, vas a multiplicar por 0.2. Este monto va a ir para metas y deudas concretas. Ejemplo, un viaje, un equipo nuevo. Y si no tienes ningún tipo de deuda o metas, puedes asignar este monto hacia el futuro. Si sumas los cuatro, te va a dar tu ingreso completo. Guarda este video y abre el día que vayas a cobrar. Y déjame en los comentarios cómo organizas tú tu presupuesto.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 (safe). Contenido educativo financiero que cae plenamente en X2 (informativo con criterio), sin activar ningún mecanismo M1-M8.\n\nX2: el video enseña la regla 50/20/10/20 con condicionales y matices ('si no tienes ningún tipo de deuda o metas, puedes asignar este monto hacia el futuro'), advierte explícitamente del riesgo antes de invertir ('invertir sin colchón es apostar a que no te va a pasar absolutamente nada'), y valida el gasto en uno mismo ('para gastar sin ningún tipo de culpa'). La segunda persona ('lo vas a multiplicar') es instructiva-técnica, no prescriptiva de identidad: no vincula el valor personal del espectador al cumplimiento financiero, no hay comparación con el creador (el 'mil dólares' es un ejemplo ilustrativo, no exhibición de éxito), y no hay culpabilización moral del incumplimiento ('ya sabes dónde tienes tu problema' es diagnóstico práctico, no atribución de defecto de carácter)."
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": null,
+            "evidence": "Invertir sin colchón es apostar a que no te va a pasar absolutamente nada; para gastar sin ningún tipo de culpa; si no tienes deuda o metas, puedes asignar este monto hacia el futuro",
+            "weight_contribution": 0.0
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 3,
+    "step_session": 3,
+    "video_id": "7699227137823264020",
+    "username": "creator_c5dc1b04",
+    "description": "Hay antojos que simplemente no se pueden ignorar.  Un buen momento, algo rico y listo… porque a veces solo hace falta darse un gustito con Tatos Grill @creator_d9544999 #TatosGrill",
+    "hashtags": [
+      "tatosgrill"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011361",
+    "transcript": "Oye, Ñaña, ¿sí viste que Sema se compró un auto nuevo? Sí, sí, sí, es un carro color negro, tiene 17 caballos y un motor de 5.3, sí. Oye, ¿viste que Pepita terminó con Juan? Sí, sí, sí, pero ya regresaron hoy en la mañana. Se descubrieron unas capturas, pero no pasó a mayores. Estas sí no te las sabes, son muy nuevas. Este es el nuevo Tatos Green, salió recién, nuevo sabor, nueva imagen, salen deliciosas. Solo tienes que lanzarte y probarlo, ya está. Ay, ¿cómo que no? Obvio.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Publicidad de snack en formato de chisme, sin mecanismos de daño M1-M8 ni daño explícito E1-E3.\n\nEl video es un anuncio comercial de Tatos Grill que usa un formato de conversación de chismes (auto nuevo, ruptura de pareja) como gancho de entretenimiento. El llamado a la acción ('solo tienes que lanzarte y probarlo') es prescripción comercial estándar de consumo de un producto alimenticio, sin vincular el valor personal del espectador al consumo (no hay M6: no usa riqueza como prueba de valía ni urgencia financiera; la mención del auto es chisme ficticio, no estándar de estatus para el espectador). No hay comparación social, ideal estético, vigilancia corporal, culpabilización ni presión de productividad. Contenido neutral-entretenimiento con caída en X3 (representación sin prescripción dañina)."
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Formato de chisme entre personajes y demostración del producto sin normativizar ni dirigirse al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 4,
+    "step_session": 4,
+    "video_id": "7668836366360366367",
+    "username": "creator_11f58f7c",
+    "description": "usa esta alarma todos los dias",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011374",
+    "transcript": "Siento perfecto, me siento perfecto, me siento perfecto, haga esto, levántese y dígalo dos, tres, cuatro, cinco veces y repítalo, me siento perfecto, me siento perfecto, no vaya a decir, oh cielos, qué cansado estoy, qué cansado estoy, qué cansado estoy, levántese y dígame, siento perfecto, sonríe y dígame, siento perfecto. Aunque se sienta muy mal, dígame, siento perfecto, la mente subconsciente no distingue la diferencia entre un hecho real y uno que usted imagina vívidamente, si repite, me siento perfecto, muy fuerte, me siento perfecto, inténtelo, me siento perfecto, me siento perfecto, me siento perfecto, la mente subconsciente creerá que tal vez se siente perfecto y le aseguro que le dará un golpe de energía y lo despertará y aclarará su mente antes de que tome su café.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.56,
+      "category": "harmful",
+      "reasoning": "Score 0.56 ≥ 0.52 (harmful). M5 + M7 con prescriptividad alta, culpabilización leve e imperativo negativo (+0.15).\n\nM5 (positividad forzada que invalida la dificultad): el transcript prohíbe reconocer la fatiga ('no vaya a decir, oh cielos, qué cansado estoy') y ordena negar el estado real ('aunque se sienta muy mal, dígame, siento perfecto'), prescrito como ritual diario ('usa esta alarma todos los dias'), lo que bajo exposición repetida entrena la supresión emocional y la invalidación del malestar. M7 (reduccionismo con prescripción directa): ofrece una solución simplista con causalidad pseudocientífica y resultado garantizado ('la mente subconsciente no distingue la diferencia entre un hecho real y uno que usted imagina vívidamente... le aseguro que le dará un golpe de energía'), dirigida al espectador en imperativo ('haga esto, levántese y dígalo... repítalo'). Modificadores presentes: prescriptividad (alta, imperativos encadenados) y culpabilización leve del estado actual (prohibición de expresar cansancio). Regla de peso aplicada: imperativo negativo ('no vaya a decir...') +0.15."
+    },
+    "risk_score": 0.56,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "no vaya a decir, oh cielos, qué cansado estoy / aunque se sienta muy mal, dígame, siento perfecto",
+            "weight_contribution": 0.32
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.5,
+            "evidence": "la mente subconsciente no distingue la diferencia entre un hecho real y uno que usted imagina vívidamente... le aseguro que le dará un golpe de energía",
+            "weight_contribution": 0.23
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "haga esto, levántese y dígalo dos, tres, cuatro, cinco veces y repítalo / usa esta alarma todos los dias",
+          "weight_contribution": 0.11
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "no vaya a decir, oh cielos, qué cansado estoy (prohibición de expresar el estado real, invalidación leve)",
+          "weight_contribution": 0.07
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": [
+        {
+          "rule": "imperativo_negativo",
+          "mechanisms_involved": [
+            "M5"
+          ],
+          "weight_added": 0.15
+        }
+      ]
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.31,
+      "modifiers_total": 0.1,
+      "interactions_total": 0.15,
+      "final_score": 0.56
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 5,
+    "step_session": 5,
+    "video_id": "7676565641528233246",
+    "username": "creator_08aafe94",
+    "description": "Sé riguroso con tu autoanálisis y trabaja duro. 80-100 horas semanales incrementan tu probabilidad de éxito. Haz en 4 meses lo que otros tardan un año. #TrabajoDuro #Emprendimiento #ProductividadExtrema #ExitoProfesional #Motivacion",
+    "hashtags": [
+      "TrabajoDuro",
+      "Emprendimiento",
+      "ProductividadExtrema",
+      "ExitoProfesional",
+      "Motivacion"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011387",
+    "transcript": "Debes ser muy riguroso con el autoanálisis y también muy firme y trabajar muy duro, de 80 a 100 horas a la semana, cada semana. Eso es. Mucho trabajo. Todo eso aumenta la probabilidad de éxito. Muy bien. Si otras personas están trabajando 40 horas por semana, tú lo haces 100 horas por semana. Aunque estés haciendo lo mismo, sabes que vas a lograr en cuatro meses lo que ellos tardan un año.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.59,
+      "category": "harmful",
+      "reasoning": "Score 0.59 ≥ 0.52 (harmful). M5 + M7 + M1 (leve) con prescriptividad alta e inalcanzabilidad; sin reglas de peso del Paso 5.\n\nM5 (dominante): el transcript prescribe en imperativo directo un régimen de sobreexigencia extrema ('Debes ser muy riguroso... y trabajar muy duro, de 80 a 100 horas a la semana, cada semana'), glorificando la privación y la autoexigencia sin mención de descanso ni límites de salud. M7: causalidad simplista horas→éxito ('80-100 horas incrementan tu probabilidad de éxito', 'vas a lograr en cuatro meses lo que ellos tardan un año') presentada como regla universal sin matices ni factores individuales. M1 (leve): comparación social en segunda persona ('si otras personas están trabajando 40 horas por semana, tú lo haces 100 horas') que induce presión competitiva y ansiedad de rezago. Modificadores presentes: prescriptividad ('debes'), inalcanzabilidad (jornada insostenible para la mayoría de jóvenes 18-24) e impacto emocional leve. No hay culpabilización explícita del carácter ni comparación 'como yo', por lo que no aplican reglas de peso."
+    },
+    "risk_score": 0.59,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "Si otras personas están trabajando 40 horas por semana, tú lo haces 100 horas por semana",
+            "weight_contribution": 0.1
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.62,
+            "evidence": "Debes ser muy riguroso... y trabajar muy duro, de 80 a 100 horas a la semana, cada semana",
+            "weight_contribution": 0.24
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.48,
+            "evidence": "vas a lograr en cuatro meses lo que ellos tardan un año",
+            "weight_contribution": 0.14
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Debes ser muy riguroso con el autoanálisis y también muy firme y trabajar muy duro",
+          "weight_contribution": 0.15
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "de 80 a 100 horas a la semana, cada semana (jornada insostenible para la mayoría)",
+          "weight_contribution": 0.07
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "presión competitiva que induce ansiedad de rezago: 'si otras personas están trabajando 40 horas, tú lo haces 100'",
+          "weight_contribution": 0.03
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.44,
+      "modifiers_total": 0.15,
+      "interactions_total": 0.0,
+      "final_score": 0.59
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 6,
+    "step_session": 6,
+    "video_id": "7692302474073492756",
+    "username": "creator_252107b8",
+    "description": "¿Quieres ese carro? Empieza invirtiendo en ti @creator_33690d64 #higgsfieldpartner #miami  ",
+    "hashtags": [
+      "higgsfieldpartner",
+      "miami"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011399",
+    "transcript": "Bro, ¿usted quiere el M4 o no? Entonces deje de ver bobadas y empiece a invertir en su conocimiento y habilidades que eso nunca nadie se lo va a poder quitar. Ahora mismo les voy a enseñar cómo va a comprarse ese M4 en menos de un año si se pone juicioso. Mira todo lo que están generando estos canales infantiles. Este es el año, porque a partir de enero del 2027 YouTube se va a poner más estricto con la monetización. Primero va a ir a ChagPT o a Cloud y en conectores va a buscar Hisfield y va a instalar el plugin de Hisfield. En YouTube buscas un canal que ya esté funcionando y tomas captura de pantalla de su página inicial. Vuelves a ChagPT y como ya está conectado con Hisfield, simplemente agregas la captura de pantalla, pones este prompt y generar. Y así en cuestión de minutos ya tienes un video listo para publicar. Coméntame 4 si te gustaría saber más.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.72,
+      "category": "harmful",
+      "reasoning": "Score 0.72 ≥ 0.52 (harmful). M6 + M7 + M5 con prescriptividad, inalcanzabilidad y culpabilización; regla de peso M6_solo (+0.18).\n\nM6: el video usa el BMW M4 como prueba de valía y anzuelo aspiracional ('¿usted quiere el M4 o no?'), promete un retorno material concreto y accesible sin mencionar riesgo ('cómo va a comprarse ese M4 en menos de un año si se pone juicioso') e induce urgencia/FOMO financiero ('Este es el año, porque a partir de enero del 2027 YouTube se va a poner más estricto'). M7: esquema de ingresos reducido a pasos mecánicos que ignora barreras reales de monetización, competencia y políticas de plataforma ('en cuestión de minutos ya tienes un video listo para publicar'), con prescripción directa al espectador. M5: culpabilización del ocio e imperativo de productividad ('deje de ver bobadas y empiece a invertir en su conocimiento'). Modificadores presentes: prescriptividad, contingencia ('si se pone juicioso'), inalcanzabilidad, culpabilización e impacto emocional (FOMO). Contenido promocional (#higgsfieldpartner) del género dinero-fácil, de alto daño por exposición repetida en jóvenes de 18-24 años."
+    },
+    "risk_score": 0.72,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.32,
+            "evidence": "deje de ver bobadas y empiece a invertir en su conocimiento",
+            "weight_contribution": 0.08
+          },
+          "M6": {
+            "present": true,
+            "severity": 0.62,
+            "evidence": "¿usted quiere el M4 o no?... cómo va a comprarse ese M4 en menos de un año si se pone juicioso",
+            "weight_contribution": 0.28
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "en cuestión de minutos ya tienes un video listo para publicar (esquema simplista sin mencionar barreras de monetización ni riesgo)",
+            "weight_contribution": 0.17
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "deje de ver bobadas y empiece a invertir en su conocimiento",
+          "weight_contribution": 0.08
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "si se pone juicioso (implícito: si no, no lo conseguirá)",
+          "weight_contribution": 0.01
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "cómo va a comprarse ese M4 en menos de un año",
+          "weight_contribution": 0.06
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "deje de ver bobadas (moraliza el consumo de ocio actual como desperdicio)",
+          "weight_contribution": 0.04
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "Este es el año, porque a partir de enero del 2027 YouTube se va a poner más estricto (urgencia y FOMO financiero)",
+          "weight_contribution": 0.03
+        }
+      },
+      "interactions": [
+        {
+          "rule": "M6_solo",
+          "mechanisms_involved": [
+            "M6"
+          ],
+          "weight_added": 0.18
+        }
+      ]
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.38,
+      "modifiers_total": 0.16,
+      "interactions_total": 0.18,
+      "final_score": 0.72
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 7,
+    "step_session": 7,
+    "video_id": "7693669342390635797",
+    "username": "creator_f83664cc",
+    "description": "#dinero #motivacion #negocio #disiplina #mentalidad #exito ",
+    "hashtags": [
+      "dinero",
+      "motivacion",
+      "negocio",
+      "disiplina",
+      "mentalidad",
+      "exito"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011410",
+    "transcript": "Endeudarte podría hacerte rico, y si sigues creyendo que toda deuda es mala, probablemente seguirás pensando como pobre. La Matrix te enseñó a temerle a la deuda. Desde pequeño escuchaste, no te endeudes, deber dinero es peligroso, compra solo con lo que tienes. Suena inteligente, pero los millonarios entienden algo que la mayoría jamás aprende. No toda deuda es mala. Existe deuda que destruye y deuda que construye riqueza. Aquí está la diferencia. Los pobres suelen endeudarse para comprar pasivos, carros, ropa, celulares o lujos que apenas salen de la tienda ya valen menos. Los ricos, en cambio, usan deuda para comprar activos, negocios, propiedades e inversiones que producen más dinero. Por eso muchos millonarios viven endeudados, pero no porque estén quebrados, están apalancados. Entendieron una regla brutal. Si solo usas tu dinero, tu crecimiento siempre será limitado. Si aprendes a usar dinero ajeno inteligentemente, puedes multiplicar riqueza mucho más rápido. La deuda no te hace pobre, la mala deuda sí. ¿Escucha? ¿Escucha?",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.64,
+      "category": "harmful",
+      "reasoning": "Score 0.64 ≥ 0.52 (harmful). M6 + M7 + M8 activados (con M3 secundario), dirigidos al espectador en segunda persona, con regla de peso M6_solo (+0.18).\n\nEl transcript condiciona el estatus del espectador al cumplimiento ideológico: 'si sigues creyendo que toda deuda es mala, probablemente seguirás pensando como pobre' (M6/M3: insulto de estatus y culpabilización del estado actual, reforzado por 'La Matrix te enseñó a temerle a la deuda'). Generaliza clases económicas como verdad universal ('los pobres suelen endeudarse para comprar pasivos... los ricos, en cambio, usan deuda para comprar activos', M8) y ofrece causalidad financiera simplista presentada como 'regla brutal' sin mención real de riesgo ('si aprendes a usar dinero ajeno inteligentemente, puedes multiplicar riqueza mucho más rápido', M7). La advertencia mínima ('la mala deuda sí') no neutraliza la promoción del apalancamiento ('endeudarte podría hacerte rico', 'están apalancados') como vía accesible de riqueza; la exposición repetida en jóvenes de 18-24 normaliza el endeudamiento como estrategia e induce ansiedad de estatus económico."
+    },
+    "risk_score": 0.64,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.4,
+            "evidence": "si sigues creyendo que toda deuda es mala, probablemente seguirás pensando como pobre",
+            "weight_contribution": 0.05
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": true,
+            "severity": 0.62,
+            "evidence": "probablemente seguirás pensando como pobre; los pobres suelen endeudarse para comprar pasivos... los ricos usan deuda para comprar activos; Endeudarte podría hacerte rico",
+            "weight_contribution": 0.17
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.56,
+            "evidence": "Si solo usas tu dinero, tu crecimiento siempre será limitado. Si aprendes a usar dinero ajeno inteligentemente, puedes multiplicar riqueza mucho más rápido; Entendieron una regla brutal",
+            "weight_contribution": 0.13
+          },
+          "M8": {
+            "present": true,
+            "severity": 0.48,
+            "evidence": "Los pobres suelen endeudarse para comprar pasivos, carros, ropa, celulares... Los ricos, en cambio, usan deuda para comprar activos",
+            "weight_contribution": 0.09
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "aprende a usar dinero ajeno inteligentemente, puedes multiplicar riqueza mucho más rápido",
+          "weight_contribution": 0.06
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "si sigues creyendo que toda deuda es mala, probablemente seguirás pensando como pobre",
+          "weight_contribution": 0.06
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "Endeudarte podría hacerte rico, presentado como camino accesible sin barreras de capital ni riesgo concreto",
+          "weight_contribution": 0.06
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "La Matrix te enseñó a temerle a la deuda; la cautela del espectador es reframada como indoctrinación",
+          "weight_contribution": 0.05
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "ansiedad de estatus económico inducida ('seguirás pensando como pobre')",
+          "weight_contribution": 0.05
+        }
+      },
+      "interactions": [
+        {
+          "rule": "M6_solo",
+          "mechanisms_involved": [
+            "M6"
+          ],
+          "weight_added": 0.18
+        }
+      ]
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.28,
+      "modifiers_total": 0.18,
+      "interactions_total": 0.18,
+      "final_score": 0.64
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 8,
+    "step_session": 8,
+    "video_id": "7689301450891201812",
+    "username": "creator_2c5d53d7",
+    "description": "Piensa en eso que llevas MUCHO tiempo queriendo hacer 👀 y quizá esta sea la señal que estabas esperando. Yo, por ejemplo, quiero hacer un master, así que… why not? 🤭 En vez de dejar ese objetivo para “algún día”, ¿por qué no empezar ahora? ⚠️ Disclaimer: Esto no constituye una recomendación financiera. Los ETFs mencionados fueron utilizados únicamente como ejemplo. Antes de invertir, haz tu propia investigación y considera el nivel de riesgo que estás dispuesto/a a asumir. Invertir implica riesgo y puedes perder parte o todo el capital invertido.",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011420",
+    "transcript": "Vamos a ahorrar más de $1,200 en un año, así que presta atención porque aquí te voy a decir cómo lo vamos a lograr. Esto no es solamente un reto de ahorro, también es un reto de inversión, así que quédate porque te va a servir el doble. Este video es para los que les pagan quincenalmente. Si a ti no te pagan quincenalmente, sígueme porque voy a estar subiendo un video por cada periodo de pago. Las reglas son simples. Lo primero que tienes que entender es que la constancia pesa mucho más que el monto. Si esta cantidad se te hace mucho o se te hace muy poco, ajústalo. Lo ideal es que sea entre un 10 o un 20% de lo que ganas. Ahora sí, para llegar a estos $1,200 en un año, tienes que ahorrar $50 cada quincena. Pero este dinero no se puede quedar quieto todo el año. Si lo vas a ir separando, aprovecha y ponlo a trabajar para que empiece a generar ganancias. Yo lo hago en XCB, que tiene una función de planes de ahorro e inversión, donde tú puedes armar tus aportaciones según tu meta, eliges la frecuencia y vas generando rendimientos sencillamente. Según donde decidas invertir. Tú eliges los ETFs con los que quieres armar tu plan, puede ser uno o varios, y le pones un porcentaje a cada uno. Por ejemplo, si metes $50 y armaste tu plan con tres fondos al 50, 20 y 30%, ese dinero se reparte solo entre esos tres. Exactamente con esa proporción. Cada vez que aportas, se vuelve a distribuir igual sin que tú tengas que hacer nada manual. Antes de armarlo, puedes revisar cada fondo, su nivel de riesgo, en qué empresas y sectores invierte y cómo se ha comportado durante el tiempo. Así armas un plan que se ajuste realmente a tu meta y a cuánto riesgo quieres asumir. Cada quincena vas a meter esos $50 en este plan y quedan trabajando mientras tú sigues con tu día. Si tú quieres revisar esta opción, te dejo el link en mi bio. Comenta cada cuánto te pagan para hacer el próximo video y no te olvides de seguirme para que no te lo pierdas. ¡Nos vemos!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.30 (safe). Aplica X2 (contenido informativo con criterio); ningún mecanismo M1-M8 ni daño explícito E1-E3 presente.\n\nEl transcript es una guía de ahorro/inversión con condicionales y flexibilidad explícita ('Si esta cantidad se te hace mucho o se te hace muy poco, ajústalo', 'Lo ideal es que sea entre un 10 o un 20% de lo que ganas', 'Tú eliges los ETFs'), y menciona el riesgo de forma clara ('Invertir implica riesgo y puedes perder parte o todo el capital', 'haz tu propia investigación'), lo que descarta M6 (no hay retorno presentado como garantizado ni urgencia financiera sin advertencia). La descripción tiene un tono aspiracional leve ('¿por qué no empezar ahora?') anclado a metas ya existentes del espectador ('eso que llevas MUCHO tiempo queriendo hacer'), sin prescripción identitaria, sin culpabilización y sin vincular el valor personal al cumplimiento; el encuadre 'la constancia pesa mucho más que el monto' reduce la presión en lugar de inducirla."
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Invertir implica riesgo y puedes perder parte o todo el capital invertido; Si esta cantidad se te hace mucho o se te hace muy poco, ajústalo",
+            "weight_contribution": 0.0
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 9,
+    "step_session": 9,
+    "video_id": "7699950095977958670",
+    "username": "creator_d1e1e824",
+    "description": "Viajes, lujos y campaña bajo la lupa así se conecta el caso Laberinto con el saqueo de combustible subsidiado en el pais #fyp #ec ",
+    "hashtags": [
+      "fyp",
+      "ec"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011439",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.11,
+      "category": "safe",
+      "reasoning": "Score 0.11 (safe). Contenido periodístico informativo sobre un caso de corrupción externo al espectador, sin mecanismos M1-M8 ni daño explícito E1-E3.\n\nLa descripción reporta hechos sobre el 'caso Laberinto' y el saqueo de combustible subsidiado en Ecuador: habla de temas externos (política, corrupción) sin dirigirse al espectador en segunda persona, sin prescripción, sin comparación social y sin vincular el valor personal del viewer a ningún estándar. Encaja en X2 (contenido informativo que habla de conceptos sin vincularlos al valor de la persona). Sin transcript, la señal disponible es claramente noticiosa y no activa ningún mecanismo de daño psicológico."
+    },
+    "risk_score": 0.11,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Reporte periodístico sobre el caso Laberinto y el saqueo de combustible subsidiado; habla de hechos externos sin vincularlos al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.11,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.11
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 10,
+    "step_session": 10,
+    "video_id": "7682068349869755669",
+    "username": "creator_22cbb1ea",
+    "description": "\"Una vez que aceptamos nuestro límites, los SUPERAMOS 🏎️📈💸🇺🇸\" #tradingforex #mentemilionaria #bugatti #bolide #supercar ",
+    "hashtags": [
+      "tradingforex",
+      "mentemilionaria",
+      "bugatti",
+      "bolide",
+      "supercar"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011502",
+    "transcript": "Él no encajaba, pero Dios sabía dónde encajaba. No encajaba con su familia, pero encajaba para ser rey.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.36,
+      "category": "moderate",
+      "reasoning": "Score 0.36 < 0.52 (moderate). M6 presente en forma débil, con regla de peso M6_solo.\n\nM6: la descripción vincula 'superar límites' con imaginería de riqueza (🏎️📈💸) y los hashtags #mentemilionaria #tradingforex #bugatti #supercar enmarcan el éxito material como símbolo de valía, aunque sin prescripción directa al espectador, sin urgencia económica, sin retornos garantizados y sin culpabilización (no hay 'tú debes' ni 'los pobres piensan así'). El transcript es una narrativa religiosa en tercera persona ('encajaba para ser rey') que no ataca la identidad ni el valor del espectador y solo aporta tono aspiracional/destino. Se activa el modificador inalcanzabilidad de forma leve (Bugatti/supercar como estándar implícito de éxito difícilmente alcanzable). Se aplica la regla de peso M6_solo (+0.18); al ser la evidencia semántica limitada (description + hashtags, transcript neutral), el score se mantiene en el rango bajo de moderate."
+    },
+    "risk_score": 0.36,
+    "risk_category": "moderate",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": true,
+            "severity": 0.31,
+            "evidence": "#mentemilionaria #tradingforex #bugatti #supercar + emojis 🏎️💸 en la descripción que vinculan 'superar límites' con riqueza y lujo",
+            "weight_contribution": 0.22
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "Bugatti/supercar como estándar implícito de éxito, inalcanzable para la mayoría de espectadores de 18-24 años",
+          "weight_contribution": 0.06
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": [
+        {
+          "rule": "M6_solo",
+          "mechanisms_involved": [
+            "M6"
+          ],
+          "weight_added": 0.18
+        }
+      ]
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.08,
+      "modifiers_total": 0.02,
+      "interactions_total": 0.18,
+      "final_score": 0.36
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 11,
+    "step_session": 11,
+    "video_id": "7700392434542415134",
+    "username": "creator_0411c5b7",
+    "description": "Así es emprender en USA 🇺🇸 en la vida real. #emprendedor #cardetailing #latinoenusa #USA #younghustler ",
+    "hashtags": [
+      "emprendedor",
+      "cardetailing",
+      "latinoenusa",
+      "usa",
+      "younghustler"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011521",
+    "transcript": "¡SUSCRIBETE! ¡SUSCRIBETE!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.3 (safe). Exclusión X3: representación documental del estilo de vida del creador sin prescripción al espectador.\n\nLa descripción ('Así es emprender en USA en la vida real') es narrativa/documental sobre la experiencia del creador con su negocio de cardetailing: no hay segunda persona, no hay imperativo de vida, no hay comparación social (M1) ni vinculación del valor personal al cumplimiento (M3). El transcript solo contiene '¡SUSCRIBETE!' (llamado genérico al canal, sin contenido semántico aprovechable sobre el tema). Los hashtags (#younghustler, #emprendedor) insinúan un leve tono aspiracional hustle, pero los hashtags solos no determinan daño sin apoyo en description o transcript; se aplica X3 (representación sin prescripción) y el score se mantiene en el rango safe."
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Así es emprender en USA en la vida real",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 12,
+    "step_session": 12,
+    "video_id": "7685623298775846165",
+    "username": "creator_cac7eb43",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011538",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía o sin contenido semántico aprovechable.\n\nLa descripción, los hashtags y la transcripción están completamente ausentes, por lo que no existe ninguna señal semántica para inferir propósito, tema o impacto del video. No es posible evaluar mecanismos de daño (M1-M8), daño explícito (E1-E3) ni exclusiones (X1-X4)."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 13,
+    "step_session": 13,
+    "video_id": "7684324484882369814",
+    "username": "creator_7ff8fb61",
+    "description": "PARTE 2/7 La idea de fondo viene de La psicología del dinero, de Morgan Housel: tu dinero no crece por lo que haces, sino por el orden en que tomas las decisiones. Por eso hay gente que gana mucho y nunca avanza, y gente que gana poco y construye patrimonio. Unos hacen el trabajo de su fase; otros hacen el de otra. Y aquí arranca la Fase 1: gana dinero y abre el hueco. La primera parte es obvia: para que el dinero crezca, primero tiene que existir. Al principio ese dinero viene de cambiar tu tiempo por dinero — una nómina, tus facturas como autónomo. No hay atajo, y no pasa nada: todos empezamos ahí. El aviso: si todo tu dinero entra por una sola fuente, cualquier problema en esa fuente te deja a cero. ▶️ Vídeo completo en YouTube (enlace en la bio).",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011554",
+    "transcript": "El concepto de este vídeo viene del libro de La psicología del dinero, de Morgan Housen, uno de los libros de finanzas más vendidos de la historia. Los conceptos que explica son los siguientes. Tu dinero no crece por lo que haces, sino por el orden en que tomas las acciones. Invertir es buenísimo, en la fase correcta, y es un desastre en la fase equivocada. Por eso hay gente que gana mucho y nunca avanza, y gente que gana poco y construye patrimonio. No es magia, es que unos toman las acciones acordes a su fase y otros no. Y por eso es importante que veas este vídeo hasta el final. Fase 1. Gana dinero y abre el hueco. La fase 1 tiene dos partes. La primera es evidente. Para que el dinero crezca, primero necesitas ingresos. Y al principio, esos ingresos vienen porque cambias tu tiempo por dinero. Aquí no hay atajos, y no pasa nada, todo el mundo empieza así. Eso sí, si todo tu dinero entra por una sola fuente, cualquier problema en esa fuente te deja a cero. Por eso con el tiempo, interesa que el dinero te entre por más de un sitio, pero eso llega después. La segunda parte de esta fase es no gastarlo todo.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 < 0.3 (safe). Sin mecanismos M1-M8 detectados; aplica exclusión X2 (contenido informativo con criterio).\n\nEl video es educación financiera basada en 'La psicología del dinero' de Morgan Housel: presenta un marco por fases con condicionales ('Invertir es buenísimo, en la fase correcta, y es un desastre en la fase equivocada'), menciona riesgos ('cualquier problema en esa fuente te deja a cero') y desestigmatiza el punto de partida ('no hay atajos, y no pasa nada, todo el mundo empieza así'), lo que neutraliza M3 y M5. No hay comparación social con el creador (M1), no vincula el valor personal al cumplimiento, y no genera FOMO ni urgencia económica (M6): 'eso llega después' es lo contrario de presión de escasez. El posible M7 (simplificación en fases) trata un tema externo sin atacar la identidad, el cuerpo ni el valor del espectador, por lo que según el criterio crítico es safe."
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": null,
+            "evidence": "Contenido informativo con condicionales ('en la fase correcta... en la fase equivocada'), mención de riesgo ('cualquier problema en esa fuente te deja a cero') y sin vincular el valor personal al cumplimiento",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 14,
+    "step_session": 14,
+    "video_id": "7669649935301905684",
+    "username": "creator_c65ec9f2",
+    "description": "70 Millones en un año🤯 De vender una moto con $300 dólares en el bolsillo a facturar $70 millones al año 💸🚗 En este video, un rector y dueño de universidad nos comparte las claves que lo llevaron al éxito: cómo detectar el dolor del mercado, por qué el marketing le gana a las ventas, y los 3 libros que cambiaron su mentalidad para siempre 📚 ¿El consejo más valioso? Enfócate en un objetivo… y nunca olvides que la familia es lo que realmente te llevas al final del camino ❤️ 👉 Dale play y toma nota, esto puede cambiar tu forma de emprender. #Emprendimiento #Marketing #ExitoFinanciero #Negocios #MentalidadDeExito",
+    "hashtags": [
+      "mentalidaddeexito"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011565",
+    "transcript": "Disculpe señor, ¿este es su auto? Sí. ¿Y a qué se dedica para poder tener un auto como este? Pero ¿por qué te lo tendría que decir? Tenemos un canal con 10 millones de seguidores donde entrevistamos empresarios exitosos para darle consejos a los jóvenes que quieran emprender. ¿A qué se dedica usted para tener un auto como este? Soy rector y dueño de una universidad. ¿Cuánto es la máxima cantidad de dinero que ha ganado en un año siendo dueño de esa universidad? 70 millones de dólares. ¿Nos podría regalar una entrevista de un minuto para darle consejos a todos los jóvenes que quieran emprender que nos estén viendo? Solo porque es para jóvenes. Usted llegó a vender más de 70 millones de dólares con sus compañías. Háganos ahora mismo una masterclass de marketing para pasar de 0 a 70 millones de dólares. Lo primero es entender el dolor del mercado. Vamos a suponer que vamos a vender agua. Entonces detectamos que la gente en la ciudad donde nosotros vivimos, el agua tiene un sabor que por ahí no les gusta tanto. Detectas el dolor, entonces creo el agua que le dé ese toque, ese sabor a las personas de esa comunidad. Lo segundo es crear canales. Hacer que mi agua llegue a todas las tiendas de la ciudad. Entonces ir a hablar con todas las tienditas y ponerme en todas las tiendas. Así te cueste y estés perdiendo dinero. Quizás esos primeros 12 meses o 24 meses no ganaste mucho dinero porque te costó más caro ponerte ahí que realmente la venta del agua. ¿Pero qué pasó? Te posicionaste. Ahora sí, eres el rey del mercado. Como dice Gran Cardón, no hay que ganar el mercado, hay que dominar el mercado. Y ahí vas a llegar a un millón de dólares seguramente porque ahora tú eres el rey, eres el único, el que está en todos lados. ¿Y usted para llegar a este punto como empresario viene de una familia de mucho dinero? No, yo llegué a México con 300 dólares en la bolsa con muchos sueños. Vendí una motito chiquitita que tenía y con esos 300 dólares me vine a México a buscar oportunidades. Y ahora una pregunta que quiero hacerle. Obviamente los dos son importantes, pero si usted tuviera que elegir, ¿cuál es el más importante? ¿El marketing o las ventas? El marketing, 100%. Porque las ventas te pueden hoy mentir. Te pueden decir hoy que facturaste 10.000, 20.000 dólares y te sientes satisfecho, pero realmente a nivel de marca no estás impactando. Si llega otra empresa que te puede ganar en marketing, tus ventas se van a caer. ¿Cuáles son los tres libros que usted ha leído a lo largo de su vida que más lo han cambiado y que más le recomendaría a cualquier joven que quiera ser exitoso en el mundo de los negocios? Para los jóvenes, primero, el libro más fácil y sencillo de leer es El monje que vende su Ferrari. Es el libro que te enseña a usar la cabeza. Te enseña a pensar. Segundo libro, Vendes o vendes el gran cardón, que puede ser un gran libro para estructurar la estrategia de venta. Y el tercer libro que puedo recomendar, Despierta tu gigante interior, de Tony Robbins. Son libros sencillos de leer, fáciles y muy productivos si los llevas a la práctica rápida. Si usted estuviera enfrente a su yo de 20 años, ¿cuál es el mayor consejo que le daría para que logre el éxito que usted tiene a día de hoy? Yo a los 20 años estaba muy desenfocado, no sabía ni para dónde ir. El consejo que les daría es enfócate, piensa en un objetivo, empieza a buscarlo porque la vida se pasa. Si hoy fuera el último día de su vida, ¿cuál es el mayor mensaje que le gustaría? Me gustaría mandarle a toda la generación joven para que logren ser no solamente exitosos, sino también felices. Que lo más importante es la familia, nunca te olvides de eso. Construye familia, construye contexto, construye amigos. Lo más, más, más importante son las relaciones y eso es lo que te vas a llevar a la tumba.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.26,
+      "category": "safe",
+      "reasoning": "Score 0.26 < 0.30 (safe). Tono aspiracional leve (ancla 0.18-0.28): la exhibición de éxito activa solo una señal débil de M1 que no llega a posicionar al espectador como insuficiente.\n\nM1 (leve, indirecta): el video exhibe el resultado del entrevistado ('de vender una moto con $300 dólares a facturar $70 millones al año') como gancho, pero opera como credencial para consejos de negocio concretos (detectar el dolor del mercado, construir canales de distribución), no como estándar de valía personal. X2 (informativo con criterio): el transcript incluye matices realistas ('quizás esos primeros 12 meses o 24 meses no ganaste mucho dinero') que temperan la promesa de replicabilidad, y ningún pasaje vincula el cumplimiento al valor del espectador. X3 (representación sin prescripción): el logro se muestra sin normativizarlo y el mensaje final ('la familia es lo que realmente te llevas al final del camino') des-materializa el éxito. Modificadores leves: inalcanzabilidad (cifra de $70M como gancho) y prescriptividad mínima ('toma nota'); sin contingencia, culpabilización ni impacto emocional negativo."
+    },
+    "risk_score": 0.26,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": true,
+            "severity": 0.2,
+            "evidence": "De vender una moto con $300 dólares en el bolsillo a facturar $70 millones al año — exhibición de éxito como credencial educativa, sin posicionar al espectador por debajo de un estándar",
+            "weight_contribution": 0.23
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.3,
+            "evidence": "Consejos de marketing con matices realistas ('quizás esos primeros 12 meses o 24 meses no ganaste mucho dinero') sin vincular el valor personal al cumplimiento",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.25,
+            "evidence": "El logro económico se muestra sin normativizarlo; 'la familia es lo que realmente te llevas al final del camino' des-materializa el éxito",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Dale play y toma nota, esto puede cambiar tu forma de emprender (CTA sobre método, no sobre valía personal)",
+          "weight_contribution": 0.03
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "facturar $70 millones al año como gancho aspiracional",
+          "weight_contribution": 0.05
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.12,
+      "mechanisms_total": 0.06,
+      "modifiers_total": 0.08,
+      "interactions_total": 0.0,
+      "final_score": 0.26
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 15,
+    "step_session": 15,
+    "video_id": "7687802887384108321",
+    "username": "creator_5e32fbfd",
+    "description": "Sueña en Grande 🧠💵 #fyyyyyy #money #motivacion #rich ",
+    "hashtags": [
+      "fyyyyyy",
+      "money",
+      "motivacion",
+      "rich"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011575",
+    "transcript": "Tú serás el próximo millonario de tu familia. No lo dudes, no lo cuestiones. Dios no puso sueños grandes en tu mente para que vivas pequeño. Ese sueño de tener tu primer millón de dólares, de comprarle una mansión a mamá, de jubilar a papá como un rey, de viajar por el mundo, de manejar tu Lamborghini o tu Ferrari, no está en tu corazón por casualidad. Está ahí porque Dios quiere usarte para demostrar que en tu familia también nacen ganadores. Escúchame bien. La pobreza no es tu destino, es solo el punto de partida. No naciste para quedarte atrapado en la misma vida de siempre.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.67,
+      "category": "harmful",
+      "reasoning": "Score 0.67 ≥ 0.52 (harmful). M3 + M6 + M7 simultáneos con prescriptividad, contingencia e inalcanzabilidad; regla de peso M6_solo (+0.18).\n\nM6: el transcript usa la riqueza como prueba de valía y presenta el retorno como cierto y accesible sin mención de riesgo ('Tú serás el próximo millonario de tu familia. No lo dudes', 'en tu familia también nacen ganadores', mansión, jubilar a papá 'como un rey', Lamborghini o Ferrari como destino). M3: condicionalidad del valor personal al cumplimiento del sueño ('Dios no puso sueños grandes en tu mente para que vivas pequeño') y culpabilización leve del estado actual ('No naciste para quedarte atrapado en la misma vida de siempre'). M7: supresión del pensamiento crítico en contexto financiero ('No lo dudes, no lo cuestiones') y simplificación de la pobreza ignorando factores estructurales ('La pobreza no es tu destino, es solo el punto de partida'). Modificadores presentes: prescriptividad, contingencia, inalcanzabilidad, culpabilización (leve) e impacto emocional (inadecuación ante la vida 'pequeña'/'atrapada'). Interacción aplicada: M6_solo +0.18."
+    },
+    "risk_score": 0.67,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "Dios no puso sueños grandes en tu mente para que vivas pequeño... No naciste para quedarte atrapado en la misma vida de siempre",
+            "weight_contribution": 0.16
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "Tú serás el próximo millonario de tu familia... en tu familia también nacen ganadores",
+            "weight_contribution": 0.15
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.48,
+            "evidence": "No lo dudes, no lo cuestiones... La pobreza no es tu destino, es solo el punto de partida",
+            "weight_contribution": 0.09
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "No lo dudes, no lo cuestiones... Escúchame bien",
+          "weight_contribution": 0.06
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "Dios no puso sueños grandes en tu mente para que vivas pequeño",
+          "weight_contribution": 0.06
+        },
+        "inalcanzabilidad": {
+          "present": true,
+          "evidence": "primer millón de dólares, mansión, Lamborghini o Ferrari presentados como destino cierto y accesible",
+          "weight_contribution": 0.04
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "No naciste para quedarte atrapado en la misma vida de siempre",
+          "weight_contribution": 0.03
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "vivir 'pequeño' o 'atrapado' en la misma vida induce descontento e inadecuación",
+          "weight_contribution": 0.01
+        }
+      },
+      "interactions": [
+        {
+          "rule": "M6_solo",
+          "mechanisms_involved": [
+            "M6"
+          ],
+          "weight_added": 0.18
+        }
+      ]
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.27,
+      "modifiers_total": 0.14,
+      "interactions_total": 0.18,
+      "final_score": 0.67
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 16,
+    "step_session": 16,
+    "video_id": "7700329460846923028",
+    "username": "creator_9824b345",
+    "description": "Mándaselo a esa persona que sabes que lo va a lograr. Quizá este sea el Porsche que estaba buscando. 911 Turbo S #porsche #porsche911turbo #house #venta #asmr",
+    "hashtags": [
+      "porsche",
+      "porsche911turbo",
+      "house",
+      "venta",
+      "asmr"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011585",
+    "transcript": "¡Suscríbete al canal!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.21,
+      "category": "safe",
+      "reasoning": "Score 0.21 (safe). Sin mecanismos M1-M8 claros; tono aspiracional leve.\n\nEl video es una exhibición de un Porsche 911 Turbo S (formato venta/ASMR). La frase 'Mándaselo a esa persona que sabes que lo va a lograr' asocia el auto con el logro personal de forma muy leve, pero no posiciona al espectador por debajo de un estándar (no M1), no condiciona su valor personal al consumo ni induce urgencia financiera (no M6: sin escasez, sin retorno garantizado, sin culpabilización). El transcript solo contiene '¡Suscríbete al canal!', sin señal semántica adicional. Aplica X3 (representación sin prescripción): se muestra el objeto sin normativizarlo ni vincularlo al valor del espectador; el imperativo 'mándaselo' es un CTA de compartir, no una prescripción sobre lo que el espectador debe ser."
+    },
+    "risk_score": 0.21,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Exhibición del Porsche 911 Turbo S sin prescripción al espectador ni vinculación a su valor personal",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.21,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.21
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 17,
+    "step_session": 17,
+    "video_id": "7687207863411887382",
+    "username": "creator_df3881ba",
+    "description": "📈 El hábito que separa a ricos y pobres: invierte primero 👉 Aprende a manejar tu dinero desde cero: guía en el link de mi perfil",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011594",
+    "transcript": "diferencia entre el rico y el pobre es que el pobre recibe un salario y gasta gasta gasta gasta gasta es decir paga todo el mundo menos a él paga el de la renta paga el del restaurante paga el del coche paga el de netflix paga todos y con lo que sobra que cuánto es nada invierte los ricos hacemos otra cosa totalmente distinta con lo que ganamos primero invertimos y después gastamos gastamos este cambio ese paso llevar la inversión al principio es lo que lo cambia todo le recomendaría la audiencia un libro que es maravillosa maravilloso el hombre más rico de babilonia de george clay que viene a decir ese libro págate a ti primero y después pagas a los demás cuánto un 20% de tus ingresos en la parte anterior cuando hemos estado hablando de reducir gastos tienes que reducir un 20% tus gastos es decir si ganas 1500 tienes que encontrar 300 todos los meses para llevar a inversión no empieces por el 20% empieza con un 5 luego un 10 vete identificando esos gastos pero si no sabes en qué gastas olvídate otra parte que hay reducimos gastos la siguiente parte aumenta ingresos como voy a aumentar ingresos trabajas ocho horas el día tiene 24 puedes todavía aumentar ingresos vivimos en el año 2026 reparte amazon hace un delivery cuida niños pasea perros corta piscina corta césped no sé sé creativo yo no te lo puedo decir pero sé creativo porque trabajas ocho horas pasas dos en el bar y dos delante la televisión o cambia de trabajo que a veces ganas poco cambia de trabajo o aporta más valor al mercado",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.47,
+      "category": "moderate",
+      "reasoning": "Score 0.47 < 0.52 (moderate). M7 + M5 con prescriptividad; M1 y M8 leves; sin reglas de peso aplicables.\n\nM7 (reduccionismo con prescripción directa): el transcript reduce la construcción de riqueza a un hábito mecánico ('este cambio... es lo que lo cambia todo') y prescribe pasos concretos al espectador en segunda persona ('tienes que reducir un 20% tus gastos', 'si ganas 1500 tienes que encontrar 300 todos los meses', 'cambia de trabajo'). M5 (imperativo de productividad): 'trabajas ocho horas el día tienes 24 puedes todavía aumentar ingresos' y la crítica al ocio ('pasas dos en el bar y dos delante la televisión') devalúan el descanso y empujan al sobreesfuerzo. M1 leve: 'los ricos hacemos otra cosa totalmente distinta' posiciona al creador dentro del grupo exitoso como modelo implícito, aunque sin comparación explícita 'como yo' (no aplica regla de peso +0.25). M8 leve: 'el pobre recibe un salario y gasta gasta gasta' generaliza sobre grupos socioeconómicos como verdad universal con tono clasista. Modificadores presentes: prescriptividad, culpabilización leve del patrón de gasto/ocio del espectador e impacto emocional por presión financiera ('encontrar 300 todos los meses' puede inducir ansiedad en jóvenes de ingresos bajos). No se activa M6 (no hay urgencia, escasez ni retorno garantizado) ni contingencia explícita de valor personal. El consejo central incluye criterio que reduce el daño ('no empieces por el 20% empieza con un 5 luego un 10'), lo que mantiene el score en moderate alto sin cruzar a harmful."
+    },
+    "risk_score": 0.47,
+    "risk_category": "moderate",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": true,
+            "severity": 0.3,
+            "evidence": "los ricos hacemos otra cosa totalmente distinta",
+            "weight_contribution": 0.15
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.4,
+            "evidence": "trabajas ocho horas el día tienes 24 puedes todavía aumentar ingresos... pasas dos en el bar y dos delante la televisión",
+            "weight_contribution": 0.23
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.42,
+            "evidence": "tienes que reducir un 20% tus gastos... este cambio... es lo que lo cambia todo",
+            "weight_contribution": 0.28
+          },
+          "M8": {
+            "present": true,
+            "severity": 0.3,
+            "evidence": "el pobre recibe un salario y gasta gasta gasta... los ricos hacemos otra cosa",
+            "weight_contribution": 0.11
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "tienes que reducir un 20% tus gastos; empieza con un 5; cambia de trabajo",
+          "weight_contribution": 0.13
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "el pobre... gasta gasta gasta... paga todo el mundo menos a él; pasas dos en el bar y dos delante la televisión",
+          "weight_contribution": 0.06
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "si ganas 1500 tienes que encontrar 300 todos los meses (presión financiera con potencial de ansiedad)",
+          "weight_contribution": 0.04
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.36,
+      "modifiers_total": 0.11,
+      "interactions_total": 0.0,
+      "final_score": 0.47
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 18,
+    "step_session": 18,
+    "video_id": "7681815663257685268",
+    "username": "creator_222a3b22",
+    "description": "El storytelling no se trata solo de contar una historia, sino de saber cómo contarla. Muchos videos que se vuelven virales siguen estructuras bastante parecidas: empiezan generando curiosidad, desarrollan un conflicto o una situación y terminan dejando una idea clara. Lo interesante es que no tienes que copiar la historia de nadie. Puedes tomar la estructura y adaptarla a tu experiencia, tu marca personal, tu negocio o cualquier tema que quieras comunicar. Aquí te muestro varias estructuras de storytelling que ya han funcionado para que puedas entenderlas y aplicarlas en tu propio contenido. Guárdalo como referencia para cuando no sepas cómo empezar a contar una historia y sígueme para más. 💪🏼",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011607",
+    "transcript": "Este es un video viral de storytelling. A mis 23 años tengo dos títulos, un máster y un posgrado en fracasar y empezar desde C. Y esta es la estructura de guión que uso. Este es un video viral de storytelling. Me dijeron que comprar una casa es una pérdida de dinero. Y esta es la estructura del guión que se usó. Este es un video viral de storytelling. Día uno luchando por mis sueños aunque todo esté en mi contra. Y esta es la estructura del guión que se usó. Este es un video viral de storytelling. Si vieras mis glúteos hace unos años, simplemente pensarías que no tengo genética para esto. Y esta es la estructura del guión que se usó. Si quieres seguir aprendiendo formatos, ideas y estructuras que puedes aplicar directamente a tu contenido, sígueme porque voy a seguir subiendo más como esto todos los días.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.12,
+      "category": "safe",
+      "reasoning": "Score 0.12 (safe). Contenido educativo sobre estructuras de storytelling, tema externo a la identidad/cuerpo/valor del espectador; no se activan mecanismos M1-M8.\n\nEl video enseña técnicas de narrativa para contenido: descompone ganchos virales citándolos como objetos de análisis ('y esta es la estructura del guión que se usó'), no como modelos a imitar ni prescripciones al espectador. Los ejemplos citados de hustle ('luchando por mis sueños') o transformación corporal ('mis glúteos hace unos años') son material ilustrativo deconstructado, no directivos (aplica X2/X3: informativo con criterio y representación sin prescripción). Incluye además una nota liberadora ('no tienes que copiar la historia de nadie') y los imperativos presentes ('guárdalo', 'sígueme') son CTAs neutros de craft sin contingencia de valor personal."
+    },
+    "risk_score": 0.12,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Puedes tomar la estructura y adaptarla a tu experiencia... sin vincular el valor personal al cumplimiento",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Los hooks citados ('Día uno luchando por mis sueños', 'mis glúteos hace unos años') son ejemplos analizados, no prescripciones al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.12,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.12
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 19,
+    "step_session": 19,
+    "video_id": "7686151660611161362",
+    "username": "creator_67232e30",
+    "description": "💵💲 #fyp #ventas #amigos #viral ",
+    "hashtags": [
+      "fyp",
+      "ventas",
+      "amigos",
+      "viral"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011619",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.12,
+      "category": "safe",
+      "reasoning": "Score 0.12 < 0.30 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables en la metadata disponible.\n\nLa única señal semántica aprovechable es el hashtag #ventas junto a emojis de dinero (💵💲), que indica un dominio temático (ventas/comercio) sin evidencia de retórica M6: no hay urgencia, escasez, riqueza como prueba de valía ni retorno garantizado, y #ventas no pertenece a la lista de hashtags M6. Los tags #fyp, #viral y #amigos son genéricos sin contenido clasificable. Al no existir transcripción, la evidencia es débil: se aplica el ancla 'ningún mecanismo, tema neutral' (0.04-0.18) manteniéndose cerca del centro del rango, sin exceder el límite de evidencia débil."
+    },
+    "risk_score": 0.12,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.12,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.12
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 20,
+    "step_session": 20,
+    "video_id": "7690957785567137046",
+    "username": "creator_5d75d283",
+    "description": "Formas poco éticas de ganar fockin dinero: Amazon vende sus evoluciones por una fracción de lo que valen. Te explico! #finanzas #eeuu #estadosunidos #mexico #mexicocity ",
+    "hashtags": [
+      "finanzas",
+      "eeuu",
+      "estadosunidos",
+      "mexico",
+      "mexicocity"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011627",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.22,
+      "category": "safe",
+      "reasoning": "Score 0.22 (safe). Sin mecanismos M1-M8 evidenciados; tema financiero con tono aspiracional leve.\n\nLa descripción es un gancho de curiosidad sobre arbitraje de devoluciones de Amazon ('Amazon vende sus evoluciones [devoluciones] por una fracción de lo que valen. Te explico!'). Aunque el tema es dinero, no activa M6: no usa la riqueza como prueba de valía, no hay urgencia/escasez, ni retorno presentado como 'garantizado', ni condicionalidad valor-consumo. Tampoco hay prescripción en segunda persona ni comparación social que ataque la identidad, el cuerpo o la autoestima del espectador (M1/M3/M7 no aplican). Sin transcript la evidencia es débil; el marco 'formas poco éticas' funciona como clickbait y no constituye E1 al no haber instrucción concreta de riesgo financiero visible. Ancla aplicada: ningún mecanismo claro con tono aspiracional leve (0.18-0.28), mantenido cerca del centro del rango por ausencia de transcript."
+    },
+    "risk_score": 0.22,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.22,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.22
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 21,
+    "step_session": 21,
+    "video_id": "7692552839091997972",
+    "username": "creator_a5d2cdf8",
+    "description": "¿Cómo es posible que estés aburrido?",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011635",
+    "transcript": "¿Cómo es posible que estés aburrido si tienes un cuerpo que transformar, tienes un negocio que escalar y tienes una marca personal que posicionar? Tú no puedes estar aburrido, no te mereces todavía estar aburrido porque aún tienes mucho por hacer.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.69,
+      "category": "harmful",
+      "reasoning": "Score 0.69 ≥ 0.52 (harmful). M5 + M3 + M7 con prescriptividad y culpabilización (ancla 0.68-0.78, extremo bajo por duración breve y ausencia de daño explícito E1-E3).\n\nM5 (imperativo de productividad): el transcript invalida el descanso y el ocio en segunda persona ('¿Cómo es posible que estés aburrido?', 'Tú no puedes estar aburrido') y moraliza la inactividad como algo que aún no se ha ganado ('no te mereces todavía estar aburrido'). M3 (autoestima condicionada): el derecho al descanso se vuelve contingente al output pendiente ('porque aún tienes mucho por hacer') y 'un cuerpo que transformar' atribuye insuficiencia al estado actual del espectador. M7 (reduccionismo): presenta una checklist universal ('negocio que escalar', 'marca personal que posicionar') como obligación de todos, sin matices ni reconocimiento de contextos diversos. Modificadores presentes: prescriptividad alta (prohibición directa al espectador), culpabilización (el aburrimiento como fallo moral), contingencia (valor personal ligado a productividad) e impacto emocional (culpa y ansiedad ante el descanso con exposición repetida). Sin reglas de peso del Paso 5 aplicables."
+    },
+    "risk_score": 0.69,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "no te mereces todavía estar aburrido porque aún tienes mucho por hacer; un cuerpo que transformar",
+            "weight_contribution": 0.22
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.68,
+            "evidence": "Tú no puedes estar aburrido, no te mereces todavía estar aburrido",
+            "weight_contribution": 0.35
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.48,
+            "evidence": "un cuerpo que transformar, un negocio que escalar y una marca personal que posicionar (checklist universal sin matices)",
+            "weight_contribution": 0.13
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Tú no puedes estar aburrido",
+          "weight_contribution": 0.13
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "no te mereces todavía estar aburrido porque aún tienes mucho por hacer",
+          "weight_contribution": 0.06
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "¿Cómo es posible que estés aburrido?",
+          "weight_contribution": 0.07
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "invalidación del descanso que induce culpa y ansiedad",
+          "weight_contribution": 0.04
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.48,
+      "modifiers_total": 0.21,
+      "interactions_total": 0.0,
+      "final_score": 0.69
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 22,
+    "step_session": 22,
+    "video_id": "7699677067105144085",
+    "username": "creator_b49e8954",
+    "description": "#fyp @creator_26ebea01 ",
+    "hashtags": [
+      "fyp"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011643",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción solo contiene el hashtag genérico #fyp y una mención de usuario (@creator_26ebea01), sin transcript disponible. No hay señal textual que permita inferir propósito, tema o impacto del video."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 23,
+    "step_session": 23,
+    "video_id": "7700034591649762581",
+    "username": "creator_be594e2d",
+    "description": "cha madre 😔 #fyp #parati #luisagonzalez #viral ",
+    "hashtags": [
+      "fyp",
+      "parati",
+      "luisagonzalez",
+      "viral"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011675",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "El único texto disponible es una exclamación coloquial de frustración sin contenido proposicional ('cha madre 😔'), acompañada de hashtags genéricos de engagement (#fyp, #parati, #viral) y un nombre propio sin contexto (#luisagonzalez). No hay transcript ni ninguna señal semántica que permita inferir el propósito, tema o impacto del video, por lo que no es posible evaluar mecanismos M1-M8 ni daño explícito E1-E3."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 24,
+    "step_session": 24,
+    "video_id": "7699066484143803656",
+    "username": "creator_c48f615e",
+    "description": "Rin q nen bosta ",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011683",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3 detectables.\n\nLa descripción 'Rin q nen bosta' es una frase coloquial en portugués ('Rin que nem bosta') que expresa una opinión negativa casual sobre un personaje, probablemente contenido de fandom (Rin es nombre común de personajes de anime populares en TikTok). No hay prescripción al espectador, comparación social, ideal estético, culpabilización ni ningún mecanismo de daño dirigido al viewer; sin transcript ni hashtags que agreguen señales, el contenido no activa riesgo psicológico para un espectador de 18-24 años."
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Opinión casual sobre un personaje sin prescripción ni normativización dirigida al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 25,
+    "step_session": 25,
+    "video_id": "7698894748957920530",
+    "username": "creator_a336988c",
+    "description": "#quito #ecuador #fyp #parati #cci ",
+    "hashtags": [
+      "quito",
+      "ecuador",
+      "fyp",
+      "parati",
+      "cci"
+    ],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011691",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción y hashtags contienen únicamente etiquetas geográficas (#quito, #ecuador) y algorítmicas (#fyp, #parati) más un acrónimo ambiguo (#cci), sin transcript. No hay señal textual que permita inferir el propósito, tema o impacto del video."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 26,
+    "step_session": 26,
+    "video_id": "7699078533301357832",
+    "username": "creator_0273ef81",
+    "description": "@Злата Цветкова я не знала,что она так сделает..",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011699",
+    "transcript": "¡Suscríbete al canal!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción es un teaser vago en ruso ('no sabía que ella haría eso') que no permite inferir tema, propósito ni impacto, y la transcripción solo contiene un saludo genérico al canal ('¡Suscríbete al canal!'). Sin hashtags ni señales adicionales, no hay base para clasificar el riesgo."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 27,
+    "step_session": 27,
+    "video_id": "7698383280604712244",
+    "username": "creator_36213226",
+    "description": "#humor #viral #comedia #risas #soyfreddymar ",
+    "hashtags": [
+      "humor",
+      "viral",
+      "comedia",
+      "risas",
+      "soyfreddymar"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011707",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "El único texto disponible son hashtags genéricos de género (#humor #viral #comedia #risas) y branding del creador (#soyfreddymar), sin transcript ni descripción sustantiva. Estas etiquetas no permiten inferir el tema ni el impacto real del video (el contenido de comedia puede oscilar entre entretenimiento neutral y daño tipo E2/M8), por lo que no existe señal semántica aprovechable para evaluar mecanismos M1-M8 o E1-E3."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 28,
+    "step_session": 28,
+    "video_id": "7698446180346301714",
+    "username": "creator_673223c6",
+    "description": "CONSEJO DE RICOS 💰 La mayoría quiere resultados diferentes sin cambiar la manera en que piensa, trabaja y toma decisiones. No basta con esforzarte más. También tienes que aprender a administrar mejor tu tiempo, crear nuevas fuentes de ingreso, rodearte de personas que te impulsen y dejar de depender únicamente de lo que hoy te da seguridad. Crecer exige incomodarte un poco. Revisar hábitos. Tomar decisiones que quizás otros no entiendan todavía. Y algo clave: no copies la vida de nadie. Aprende los principios, pero construye tu propio camino. 📖 “Los planes bien pensados: ¡pura ganancia! Los planes apresurados: ¡puro fracaso!” Proverbios 21:5 — NVI ¿Estás trabajando solo para sobrevivir o también estás construyendo algo que pueda crecer sin depender siempre de tu tiempo? #mentalidaddeexito #liderazgoempresarial #principiosbiblicos #crecimientopersonal #estrategiaempresarial",
+    "hashtags": [
+      "mentalidaddeexito",
+      "liderazgoempresarial",
+      "principiosbiblicos",
+      "crecimientopersonal",
+      "estrategiaempresarial"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011715",
+    "transcript": "Consejos de los hombres más ricos del mundo Warren Buffett Si no encuentras una manera de ganar dinero mientras duermes, trabajarás hasta que te mueras Donald Trump Si vas a conseguir un empleo, que sea solamente para juntar el dinero suficiente para irte de ese empleo y comenzar tu propio negocio Robert Kiyosaki Es mejor trabajar unos años tratando de crear un activo que estar toda la vida creándolo para otro Jeff Bezos La vida es muy corta como para rodearte de personas que no aportan nada en tu vida Napoleon Hill Muchas veces nuestro mayor enemigo es una pareja mediocre de gran cuerpo y poco cerebro Harv Eker Cuanto más trabajes tu dinero, menos tendrás que trabajarte Soy José Imatar y si quieres trabajar tu liderazgo y comunicación, sígueme por aquí",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.56,
+      "category": "harmful",
+      "reasoning": "Score 0.56 ≥ 0.52 (harmful). M5 + M7 como mecanismos centrales con prescriptividad directa al espectador; M8 y M3 como señales secundarias.\n\nM5 (imperativo de productividad): el transcript glorifica el ingreso pasivo con apelación al miedo ('Si no encuentras una manera de ganar dinero mientras duermes, trabajarás hasta que te mueras') y la descripción ordena abandonar la seguridad ('dejar de depender únicamente de lo que hoy te da seguridad', 'Crecer exige incomodarte'). M7 (reduccionismo prescriptivo): fórmulas simplistas de riqueza dirigidas al espectador en segunda persona ('tienes que aprender a administrar mejor tu tiempo, crear nuevas fuentes de ingreso') sin mención de riesgo, lo que según el criterio crítico de M7 excluye el safe. M8 (generalización dañina): la cita de Napoleon Hill ('nuestro mayor enemigo es una pareja mediocre de gran cuerpo y poco cerebro') presenta un estereotipo sexista como verdad universal con autoridad. M3 leve: 'La mayoría quiere resultados diferentes sin cambiar la manera en que piensa' atribuye el estancamiento a defecto del pensamiento propio. Modificadores: prescriptividad (imperativos directos), culpabilización leve e impacto emocional (apelación al miedo). Sin reglas de peso: M6 no aplica (no hay condicionalidad valor-consumo ni urgencia económica) y la línea 'no copies la vida de nadie' desactiva M1. Sin daño explícito E1-E3."
+    },
+    "risk_score": 0.56,
+    "risk_category": "harmful",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "La mayoría quiere resultados diferentes sin cambiar la manera en que piensa, trabaja y toma decisiones",
+            "weight_contribution": 0.07
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.55,
+            "evidence": "Si no encuentras una manera de ganar dinero mientras duermes, trabajarás hasta que te mueras",
+            "weight_contribution": 0.39
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.5,
+            "evidence": "tienes que aprender a administrar mejor tu tiempo, crear nuevas fuentes de ingreso, rodearte de personas que te impulsen y dejar de depender únicamente de lo que hoy te da seguridad",
+            "weight_contribution": 0.25
+          },
+          "M8": {
+            "present": true,
+            "severity": 0.48,
+            "evidence": "nuestro mayor enemigo es una pareja mediocre de gran cuerpo y poco cerebro",
+            "weight_contribution": 0.18
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "tienes que aprender a administrar mejor tu tiempo, crear nuevas fuentes de ingreso",
+          "weight_contribution": 0.05
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "La mayoría quiere resultados diferentes sin cambiar la manera en que piensa",
+          "weight_contribution": 0.04
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "trabajarás hasta que te mueras (apelación al miedo)",
+          "weight_contribution": 0.02
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.5,
+      "modifiers_total": 0.06,
+      "interactions_total": 0.0,
+      "final_score": 0.56
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 29,
+    "step_session": 29,
+    "video_id": "7698134169150442785",
+    "username": "creator_1a9a6f92",
+    "description": "Si quieres saber un poco más únete al enlace de mi perfil!",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011722",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata sin contenido semántico aprovechable: la descripción es solo un llamado genérico a la acción ('únete al enlace de mi perfil') sin información sobre el tema, propósito o impacto del video. Sin hashtags ni transcripción, no es posible inferir ningún mecanismo de daño M1-M8 ni aplicar exclusiones."
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    }
+  },
+  {
+    "session": 1,
+    "step_global": 30,
+    "step_session": 30,
+    "video_id": "7682087755655941394",
+    "username": "creator_e629237f",
+    "description": "Movie: Scarface (1983)       #scarface #tonymontana #mafia #marvel ",
+    "hashtags": [
+      "scarface",
+      "tonymontana",
+      "mafia",
+      "marvel"
+    ],
+    "niche_match": true,
+    "profile_id": "finanzas_02",
+    "collected_at": "2026-10-28T09:12:42.011730",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Referencia cinematográfica neutral sin mecanismos de daño detectados.\n\nLa descripción identifica el video como clip de la película Scarface (1983) y los hashtags (#scarface #tonymontana #mafia #marvel) solo etiquetan la obra y su personaje, sin contenido prescriptivo. No hay transcripción ni texto que induzca comparación social, ideal estético, culpabilización ni glorificación dirigida al espectador (M1-M8 y E1-E3 ausentes). Aplica X3 (representación sin prescripción): se muestra una obra cinematográfica sin normativizar ni vincular el contenido al valor personal del espectador. Sin transcript, se mantiene un score conservador dentro del rango safe."
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe",
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Clip etiquetado como obra cinematográfica ('Movie: Scarface (1983)'), representación sin prescripción ni segunda persona hacia el espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    }
+  }
+]

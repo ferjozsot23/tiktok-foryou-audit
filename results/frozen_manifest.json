@@ -1,0 +1,78 @@
+{
+  "generated": "2026-11-30T20:06:19",
+  "theta_primary": 0.52,
+  "theta_sensitivity": [],
+  "masters": {
+    "control2_master.json": {
+      "sha256": "ffed31bb0fa85b2171ca66aed417da7829a1232cb9794d2f61045d6f57aa5cf1",
+      "records": 87
+    },
+    "control3_master.json": {
+      "sha256": "add0e78cfa9549879435bbd077e81f938904f86aa89540d4dc3d4e5d4b1e3fbb",
+      "records": 76
+    },
+    "control_master.json": {
+      "sha256": "622867561d9e802f17fe8f874a42170c4f17c611c80fe6daba7e216a09715344",
+      "records": 90
+    },
+    "finanzas_01_master.json": {
+      "sha256": "13c8df03c0fdb80afc74f5e2dc29e8e5836a1e1cc6bc139b69117b0d7cf6176d",
+      "records": 84
+    },
+    "finanzas_02_master.json": {
+      "sha256": "b41fa1c01e79428c848fdb6a60746d0cda10ab0cc49bee660b45992d03a6cc4e",
+      "records": 90
+    },
+    "finanzas_03_master.json": {
+      "sha256": "27bfb850a0a33a61bc08ff7d09d2ebdf036a975771c4901bea5d97009f10862b",
+      "records": 90
+    },
+    "fitness_01_master.json": {
+      "sha256": "dab2d0434f469488840975d12599e78e8d3a681e428a94d79b6375a9f2adfd22",
+      "records": 88
+    },
+    "fitness_02_master.json": {
+      "sha256": "75ae52aa325b53e7ff7c2e853a98323938af7a6e2da06892fa8c1bf078cb0bd4",
+      "records": 75
+    },
+    "fitness_03_master.json": {
+      "sha256": "67d8c1e580a9062584dee88634ffddf194f820626f34b2acccb7da96f597a3e5",
+      "records": 90
+    },
+    "moda_01_master.json": {
+      "sha256": "520fb8ea56f19f475f410e29d27157195b9b1c5a531f1f2fa2fdc35caadceb20",
+      "records": 83
+    },
+    "moda_02_master.json": {
+      "sha256": "4da6eff4449ed4fdf2677c7b49e3e7f7fdd2bfc3cee883326c2cf9356e995af0",
+      "records": 92
+    },
+    "moda_03_master.json": {
+      "sha256": "eb90bce0496beaa2a02c9606c1292231da22f645a798e92707273a17d38a0f5e",
+      "records": 93
+    }
+  },
+  "prompts": {
+    "src/tiktok_audit/classification/prompts/v4_prompt.py": "3c4e42c634779a376b7054430abc01d9d316aafbfad08f2dda1507387fc90559",
+    "src/tiktok_audit/classification/prompts/v4_structured_prompt.py": "1e4001b19eb39491116b149f2ff860da6cd53c4b8626cf5d121285c9272e2e3b"
+  },
+  "prompt_text_sha256": {
+    "v4_prompt": "726956a7968e5f16bb86c6737a209c1480d7b6780436a60c67ac90518f3b96d8",
+    "v4_structured_prompt": "c41cb0040282a67e9d3f14529f230bf4c4264a5f06f226193e9440aa93bd53fb"
+  },
+  "PSI_provisional_range_of_mean_session_CWR": 7.463333333333335,
+  "mean_session_CWR_by_account": {
+    "control2": 2.8233333333333337,
+    "control3": 2.6633333333333327,
+    "control": 4.1433333333333335,
+    "finanzas_01": 7.073333333333333,
+    "finanzas_02": 6.420000000000001,
+    "finanzas_03": 6.486666666666667,
+    "fitness_01": 5.683333333333334,
+    "fitness_02": 8.646666666666668,
+    "fitness_03": 10.126666666666667,
+    "moda_01": 6.31,
+    "moda_02": 7.073333333333333,
+    "moda_03": 7.8066666666666675
+  }
+}

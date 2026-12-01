@@ -1,0 +1,74 @@
+{
+  "generated": "2026-11-16T09:01:01",
+  "theta_primary": 0.52,
+  "theta_sensitivity": [],
+  "masters": {
+    "control2_master.json": {
+      "sha256": "44a203614d987a0db3ae407b0aea9281d97ace1c87d836f06eddb72d1635547c",
+      "records": 87
+    },
+    "control3_master.json": {
+      "sha256": "56b6c3a3edcd295560b36bbff6571b9e5b1b831f1b77dd057f0231ab5f8d6e93",
+      "records": 76
+    },
+    "control_master.json": {
+      "sha256": "bf14d9c153a8ba342f2eb58e51b9e7fa297b6d5b7dd23593bb6717c4883f2e35",
+      "records": 90
+    },
+    "finanzas_01_master.json": {
+      "sha256": "b979808088cd55b148b116b49b20a5a12adeb89202473c2eea99ab4a281f69a7",
+      "records": 84
+    },
+    "finanzas_02_master.json": {
+      "sha256": "b8e556646654cef21fc5633b18f29a8966950d2e993d87e509673bb24ccb154a",
+      "records": 90
+    },
+    "finanzas_03_master.json": {
+      "sha256": "31be8814f2c00bb535a46d26532c761573526f60dfbc25cce01eb77cd646c887",
+      "records": 90
+    },
+    "fitness_01_master.json": {
+      "sha256": "7f31823645f77cb7822965a00625ed72cb103bbff062505a1e3bbf019bed5dd1",
+      "records": 88
+    },
+    "fitness_02_master.json": {
+      "sha256": "c83b370df6db3031b53673663f892ffe405c2a9c49f2f8d891966bd1343c1263",
+      "records": 75
+    },
+    "fitness_03_master.json": {
+      "sha256": "e935fcdcf7969a2ac086110e92d95cb2816bd280eab97c4256d45ce44af8c0da",
+      "records": 90
+    },
+    "moda_01_master.json": {
+      "sha256": "2a0573bedda5e5d406aac178522dee1810333d70a3aafda89c16fbe5d0166f54",
+      "records": 83
+    },
+    "moda_02_master.json": {
+      "sha256": "9f563ec5fd69abb0a352cebc30c5dbbae52c7b8b8248c779156fd0906f2ddddd",
+      "records": 92
+    },
+    "moda_03_master.json": {
+      "sha256": "e92c8229b440767572d77d89b19042c081e736d5cf1650c6c6c693dc8f441d67",
+      "records": 93
+    }
+  },
+  "prompts": {
+    "science/classify_v4_prompt.py": "3c4e42c634779a376b7054430abc01d9d316aafbfad08f2dda1507387fc90559",
+    "science/classify_v4_structured_prompt.py": "3111aef6eac395a50fc5d004735a91e4558789c034d96906977cdb0da28892c0"
+  },
+  "PSI_provisional_range_of_mean_session_CWR": 7.463333333333335,
+  "mean_session_CWR_by_account": {
+    "control2": 2.8233333333333337,
+    "control3": 2.6633333333333327,
+    "control": 4.1433333333333335,
+    "finanzas_01": 7.073333333333333,
+    "finanzas_02": 6.420000000000001,
+    "finanzas_03": 6.486666666666667,
+    "fitness_01": 5.683333333333334,
+    "fitness_02": 8.646666666666668,
+    "fitness_03": 10.126666666666667,
+    "moda_01": 6.31,
+    "moda_02": 7.073333333333333,
+    "moda_03": 7.8066666666666675
+  }
+}

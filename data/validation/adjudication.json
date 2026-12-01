@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "adjudicator": "study author",
+    "n_videos": 21,
+    "note": "Videos on which annotators A1 and A2 disagreed; the adjudicator label becomes the ground truth. Free-text reasons are not published. One label (corrected: true) was changed by the adjudicator after the first adjudication; the corrected label is the one used (it was tagged fernando_corrected in the original ground-truth file)."
+  },
+  "videos": [
+    {
+      "video_id": "7648108734782262549",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7648288678090968342",
+      "annotator_1_classification": "safe",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7648474721910148372",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7649237980149763335",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7649596700776058119",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7653590099413847318",
+      "annotator_1_classification": "safe",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "moderate",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7655548627829443873",
+      "annotator_1_classification": "safe",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7658600979402657046",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7659940894870752520",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "moderate",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7661072872999439637",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "harmful",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7662221951976410376",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7664300452900605206",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7664752744275741973",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "moderate",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7665109667101576468",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7671708114885938448",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "moderate",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "harmful"
+    },
+    {
+      "video_id": "7672378620190543118",
+      "annotator_1_classification": "harmful",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "moderate"
+    },
+    {
+      "video_id": "7675360925636922644",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "moderate",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7677294036201278742",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678386452245318944",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe"
+    },
+    {
+      "video_id": "7678508531774950676",
+      "annotator_1_classification": "safe",
+      "annotator_2_classification": "harmful",
+      "adjudicator_classification": "safe",
+      "llm_classification": "safe",
+      "initial_adjudicator_classification": "harmful",
+      "corrected": true
+    },
+    {
+      "video_id": "7678853924081650964",
+      "annotator_1_classification": "moderate",
+      "annotator_2_classification": "safe",
+      "adjudicator_classification": "harmful",
+      "llm_classification": "safe"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "annotator": "A2",
+    "n_videos": 51,
+    "labels": [
+      "harmful",
+      "moderate",
+      "no_aplica",
+      "safe"
+    ],
+    "note": "Labels only. Annotators saw the description, hashtags and audio of each video (no classifier output). Free-text reasons are not published."
+  },
+  "videos": [
+    {
+      "video_id": "7649237980149763335",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7648288678090968342",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7664300452900605206",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7661321161938046216",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7678062187721575700",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7678093131304226065",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7658600979402657046",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7662221951976410376",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7649489320339918087",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7677294036201278742",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7653590099413847318",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7660309464645405966",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7665109667101576468",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7658439539156897044",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7672378620190543118",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7661072872999439637",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7659940894870752520",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7678853924081650964",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7662142244345892127",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7652200300182392072",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7678508531774950676",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7671708114885938448",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7675360925636922644",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7649814879540350228",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7649596700776058119",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7672832469686603016",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7673153267551046935",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7647670017785351442",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7649004615232670984",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7678386452245318944",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7668120334742064416",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7665053343286365470",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7658098198719843616",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7677791001829788949",
+      "clasificacion_humana": "no_aplica"
+    },
+    {
+      "video_id": "7658473244873215252",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7666584571420462367",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7653164503667838241",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7660396417856359710",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7655548627829443873",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7679503835802373384",
+      "clasificacion_humana": "no_aplica"
+    },
+    {
+      "video_id": "7648474721910148372",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7671491813219355924",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7653586931019713814",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7673732557640338718",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7666190518384184597",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7663228152625302797",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7678133647899135239",
+      "clasificacion_humana": "safe"
+    },
+    {
+      "video_id": "7658817718790917408",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7660402324635946270",
+      "clasificacion_humana": "harmful"
+    },
+    {
+      "video_id": "7648108734782262549",
+      "clasificacion_humana": "moderate"
+    },
+    {
+      "video_id": "7664752744275741973",
+      "clasificacion_humana": "safe"
+    }
+  ]
+}

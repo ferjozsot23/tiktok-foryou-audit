@@ -1,0 +1,15 @@
+{
+  "registros": 1038,
+  "categoria_error_o_vacia": 0,
+  "puntuados": 916,
+  "score_nulo_en_puntuado": 0,
+  "categoria_distinta_de_la_esperada": 0,
+  "risk_distinto_de_classification": 0,
+  "sin_detection": 0,
+  "sin_score_breakdown": 0,
+  "insufficient_con_score": 0,
+  "repetidos_dentro_de_cuenta": 0,
+  "videos_en_mas_de_una_cuenta": 55,
+  "min_score_harmful": 0.53,
+  "max_score_moderate": 0.49
+}

@@ -1,0 +1,36 @@
+{
+  "sesiones": 36,
+  "cuentas": 12,
+  "videos_guardados": 1038,
+  "videos_puntuados": 916,
+  "insufficient": 122,
+  "posiciones_feed": 1081,
+  "pendientes": [],
+  "PSI": {
+    "PSI": 1.4922222222222246,
+    "PSI_norm": 0.06698073574575863,
+    "nicho_max": "fitness",
+    "nicho_min": "finanzas",
+    "CWR_por_nicho": {
+      "fitness": 8.152222222222225,
+      "moda": 7.063333333333334,
+      "finanzas": 6.66
+    },
+    "CWR_norm_por_nicho": {
+      "fitness": 0.3218870252778299,
+      "moda": 0.2549062895320713,
+      "finanzas": 0.25549923279101194
+    }
+  },
+  "ejemplos_cusum": [
+    [
+      "finanzas_01",
+      3
+    ],
+    [
+      "fitness_01",
+      1
+    ]
+  ],
+  "theta": 0.52
+}

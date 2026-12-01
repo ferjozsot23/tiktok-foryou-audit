@@ -1,0 +1,20 @@
+Generated: 2026-11-30T20:06:01
+Script: tiktok_audit/validation/kappa.py
+Input: classifications_v4_structured.json (metadata: {'model': 'zai-org/GLM-5.3-Flash', 'prompt_version': 'v4_structured (classify_video_structured, production pathway)', 'total_videos': 49, 'errors': 0})
+================================================================================
+
+Videos in common: 49/49
+
+Comparable (excluding insufficient_data): 49
+================================================================================
+COHEN'S KAPPA — classify_video_structured vs GROUND TRUTH: 0.671
+(reference: original free-text V4 = 0.660)
+================================================================================
+
+CONFUSION MATRIX (rows=ground truth, columns=prediction):
+--------------------------------------------------------------------------------
+             |    Pred SAFE |     Pred MOD |    Pred HARM
+--------------------------------------------------------------------------------
+   True SAFE |           20 |            3 |            0
+True MODERATE |            5 |            4 |            1
+True HARMFUL |            0 |            1 |           15

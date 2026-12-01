@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tiktok-audit"
+version = "1.0.0"
+description = "Algorithmic audit of TikTok's For You feed: exposure to digital well-being risk for Spanish-speaking youth (code and data)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Fernando Soto" }]
+keywords = ["algorithm audit", "TikTok", "recommender systems", "digital well-being", "sock puppet"]
+
+# Core: everything needed to reproduce the numbers, tables and figures of the paper from the shipped data.
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+]
+
+[project.optional-dependencies]
+# Classify videos with an OpenAI-compatible LLM server.
+classify = ["openai>=1.30"]
+# Collect a feed and transcribe it (needs ffmpeg/ffprobe on the PATH; see docs/COLLECTION.md).
+collect = ["openai>=1.30", "playwright>=1.45", "faster-whisper>=1.0", "yt-dlp"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+tiktok-audit-collect = "tiktok_audit.collection.pipeline:cli"
+tiktok-audit-classify = "tiktok_audit.classification.classify:main"
+tiktok-audit-audit = "tiktok_audit.analysis.audit_masters:main"
+tiktok-audit-protocol = "tiktok_audit.analysis.run_protocol:main"
+tiktok-audit-aggregate = "tiktok_audit.analysis.aggregate_results:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tiktok_audit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.format]
+# Frozen prompts and the long keyword lists are kept exactly as they were when the data were collected.
+exclude = ["src/tiktok_audit/classification/prompts/*", "src/tiktok_audit/collection/keywords.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = [
+    "E501",  # long lines: some are protected string constants (prompts, keyword lists)
+    "E741",  # ambiguous variable names (l, O, I) in short comprehensions of the original analysis
+    "B905",  # zip() without strict=: lengths are equal by construction
+]
+
+[tool.ruff.lint.per-file-ignores]
+"src/tiktok_audit/classification/prompts/*" = ["ALL"]
+"src/tiktok_audit/collection/keywords.py" = ["E501"]

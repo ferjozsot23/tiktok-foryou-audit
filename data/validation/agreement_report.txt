@@ -1,0 +1,6 @@
+A1 vs A2: n=49  observed agreement=0.571  Cohen's kappa=0.334
+  rows = first, columns = second:  safe: [16, 3, 1] | moderate: [8, 6, 1] | harmful: [2, 6, 6]
+A1 vs classifier: n=49  observed agreement=0.592  Cohen's kappa=0.347
+  rows = first, columns = second:  safe: [19, 0, 1] | moderate: [13, 2, 0] | harmful: [3, 3, 8]
+A2 vs classifier: n=49  observed agreement=0.653  Cohen's kappa=0.380
+  rows = first, columns = second:  safe: [25, 1, 0] | moderate: [9, 2, 4] | harmful: [1, 2, 5]

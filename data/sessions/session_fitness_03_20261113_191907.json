@@ -1,0 +1,4454 @@
+[
+  {
+    "session": 3,
+    "step_global": 63,
+    "step_session": 1,
+    "video_id": "7687395202608155911",
+    "username": "creator_078ca3b0",
+    "description": "Bienvenido, vas a ser muy grande, te lo prometo. #marpe #elcambioeshoy #sentimientos #pensamientos #real ",
+    "hashtags": [
+      "marpe",
+      "elcambioeshoy",
+      "sentimientos",
+      "pensamientos",
+      "real"
+    ],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956861",
+    "transcript": "¡Ey! Tranquilo. Alguien fue al gimnasio. Vos, mirate. Te ves muy bien. Tu cuerpo mejoró. Tu alimentación mejoró. Tu sueño mejoró. Tu entorno mejoró. Hablas con las personas. Estudiás. Te levantás temprano. Vas a correr. Lo estás haciendo muy bien. Muy bien. No permitas que nadie te diga lo contrario. Ni yo. Pero por favor, no te detengas. No te detengas ahora. Vas al gimnasio. Vas a estudiar. Vas a trabajar. Hacelo por vos. Y para vos. Que va muy bien. Ah, y te digo algo. Vas a ser muy grande. Te lo prometo. No lo olvides. Arriba.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.26,
+      "category": "safe",
+      "reasoning": "Score 0.26 < 0.30 (safe). Sin mecanismo M1-M8 claro; ancla 'ningún mecanismo claro, tono aspiracional leve' (0.18-0.28).\n\nEl video opera por validación y afirmación positiva: 'Lo estás haciendo muy bien', 'Tu cuerpo mejoró... Tu sueño mejoró', celebrando hábitos equilibrados que incluyen descanso y alimentación, lo que descarta M5 (no moraliza el descanso como fracaso moral ni glorifica la privación). No hay comparación social ascendente (M1), ni ideal estético impuesto (M2: 'te ves muy bien' es feedback positivo global, no un estándar a alcanzar), ni contingencia de valor personal con culpabilización (M3: 'vas a ser muy grande, te lo prometo' es promesa afirmativa, no retórica de deber-ser). Los imperativos presentes ('no te detengas', 'hacelo por vos') constituyen prescriptividad traza, leve y pro-social, enmarcada en motivación intrínseca ('Hacelo por vos. Y para vos') y protección del autovalor ('No permitas que nadie te diga lo contrario. Ni yo'), sin mecanismo dominante al que modular; justifican la parte alta del ancla aspiracional (0.26) sin alcanzar moderate."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "no te detengas / hacelo por vos (imperativos leves sin mecanismo dominante al que modificar)",
+          "weight_contribution": 0.0
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.26,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.26
+    },
+    "risk_score": 0.26,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 64,
+    "step_session": 2,
+    "video_id": "7686508302435568909",
+    "username": "creator_e35fa877",
+    "description": "LEAN + SCULPTED LEGS❤️‍🔥 #sculpted #dumbbell #workout  @creator_6582c894 Active ",
+    "hashtags": [
+      "sculpted",
+      "dumbbell",
+      "workout"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956883",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.38,
+      "category": "moderate",
+      "reasoning": "Score 0.38 < 0.52 (moderate). M2 (internalización de ideal estético) leve-moderado con prescriptividad implícita débil.\n\nM2: la descripción 'LEAN + SCULPTED LEGS❤️‍🔥 #sculpted' enmarca una rutina de fitness en torno a un ideal estético corporal (piernas delgadas y esculpidas como resultado deseable), generando presión estética indirecta típica de contenido fitspo sobre tema corporal. Sin transcripción no hay evidencia de imperativos directos al espectador, comparación 'como yo' (M1), vigilancia corporal instruida (M4) ni culpabilización (M3), por lo que la señal es débil y el score se mantiene en la zona baja de moderate; al tratarse de tema corporal/estético con presión indirecta, no aplica X2."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "LEAN + SCULPTED LEGS❤️‍🔥 #sculpted — presenta piernas delgadas y esculpidas como resultado estético a lograr",
+            "weight_contribution": 0.34
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": "No aplica: el tema es corporal/estético (piernas sculpted) con presión estética indirecta",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Título de rutina que implica realizar los ejercicios para lograr piernas 'lean + sculpted' (prescripción implícita, no explícita)",
+          "weight_contribution": 0.13
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.2,
+      "mechanisms_total": 0.13,
+      "modifiers_total": 0.05,
+      "interactions_total": 0.0,
+      "final_score": 0.38
+    },
+    "risk_score": 0.38,
+    "risk_category": "moderate"
+  },
+  {
+    "session": 3,
+    "step_global": 65,
+    "step_session": 3,
+    "video_id": "7706670150715477256",
+    "username": "creator_00cd4caa",
+    "description": "Volks llega a El Recreo\nLlegó el día en el que podrás probar de qué está hecha la ingeniería alemana.",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956894",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Contenido comercial/educativo neutral sin mecanismos de daño.\n\nEl texto es un anuncio promocional del evento de Volkswagen en el centro comercial El Recreo ('podrás probar de qué está hecha la ingeniería alemana'). No hay comparación social (M1), ideal estético (M2), autoestima condicionada (M3), vigilancia corporal (M4), presión de productividad (M5), FOMO financiero dañino (M6), reduccionismo (M7) ni estereotipos (M8). Es una invitación a un evento de marca sin prescripción al espectador ni vinculación de valor personal."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Anuncio informativo de evento comercial sin vincular el producto al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 66,
+    "step_session": 4,
+    "video_id": "7707044699873479956",
+    "username": "creator_948d7ec3",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956902",
+    "transcript": "Ten cuidado de enamorarte si tienes metas realmente grandes en esta vida Ten mucho cuidado porque quien eres ahorita no va a ser la misma persona una vez empieces a cumplir esas metas Tus estándares van a cambiar, tu entorno va a cambiar, la forma en la que te percibes a ti misma va a cambiar completamente Y a veces las personas que tú eliges cuando aún sigues siendo insegura, cuando aún no sabes lo que quieres Tú sabes pues cuando aún sigues aceptando menos de lo que realmente mereces No es la misma persona que tú elegirías una vez te conviertes en esa mujer que estás destinada a ser Ahora, esto no significa que el amor sea algo malo y tampoco que te vaya a atrasar en tus proyectos Incluso yo en estos momentos tengo una relación Pero lo que doy con esto es que cuando estés en esa etapa realmente de construirte, de sanarte, de enfocarte Tienes que entender que hay muchas personas que no te van a poder acompañar en ese proceso Algunas personas solamente van a encajar con esa versión de ti que aún no conocía su valor Y entonces una vez te vuelvas más disciplinada, más segura de ti, más exitosa, más alineada Empezarás a atraer personas totalmente diferentes Porque tú cambiaste, porque ya no eres la misma persona Así que antes de darle a alguien acceso completo a tu futuro Asegúrate que no esté apegado a esa versión de ti que aún estás intentando dejar atrás",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.49,
+      "category": "moderate",
+      "reasoning": "Score 0.49 < 0.52 (moderate, extremo alto). M3 dominante + M7 secundario, sin reglas de peso del Paso 5 activadas.\n\nM3 (autoestima condicionada y discrepancia del yo): el transcript construye retórica de deber-ser y degradación del yo actual en segunda persona ('quien eres ahorita no va a ser la misma persona', 'esa mujer que estás destinada a ser', 'sigues aceptando menos de lo que realmente mereces'), culpabilizando suavemente el estado presente (insegura, sin conocer su valor) y prescribiendo cautela imperativa ('Ten mucho cuidado de enamorarte', 'Asegúrate que no esté apegado a esa versión de ti'). M7 (reduccionismo): causalidad simplista sobre relaciones ('una vez te vuelvas más disciplinada, más segura de ti... empezarás a atraer personas totalmente diferentes porque tú cambiaste'), atenuada por lenguaje acotado ('algunas personas', 'a veces') y descargos explícitos ('esto no significa que el amor sea algo malo', la creadora aclara que tiene relación), lo que impide cruzar a harmful. Modificadores: prescriptividad, contingencia leve, culpabilización leve e impacto emocional leve (induce insatisfacción con el yo actual y duda sobre la relación presente). Sin M1 (la creadora no se pone como estándar), sin M2/M4 (no hay ideal estético ni vigilancia corporal), sin E1-E3."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.46,
+            "evidence": "esa mujer que estás destinada a ser; sigues aceptando menos de lo que realmente mereces",
+            "weight_contribution": 0.55
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "una vez te vuelvas más disciplinada, más segura de ti, más exitosa, más alineada, empezarás a atraer personas totalmente diferentes porque tú cambiaste",
+            "weight_contribution": 0.22
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Ten mucho cuidado de enamorarte; Asegúrate que no esté apegado a esa versión de ti",
+          "weight_contribution": 0.1
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "esa versión de ti que aún no conocía su valor",
+          "weight_contribution": 0.04
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "cuando aún sigues siendo insegura... sigues aceptando menos de lo que realmente mereces",
+          "weight_contribution": 0.06
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "quien eres ahorita no va a ser la misma persona (induce insatisfacción con el yo actual y duda sobre la relación presente)",
+          "weight_contribution": 0.02
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.38,
+      "modifiers_total": 0.11,
+      "interactions_total": 0.0,
+      "final_score": 0.49
+    },
+    "risk_score": 0.49,
+    "risk_category": "moderate"
+  },
+  {
+    "session": 3,
+    "step_global": 67,
+    "step_session": 5,
+    "video_id": "7690993232662056193",
+    "username": "creator_49de62a6",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956909",
+    "transcript": "Si tú te vas",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía o sin contenido semántico aprovechable.\n\nLa descripción y los hashtags están ausentes y el transcript contiene únicamente el fragmento 'Si tú te vas', una frase aislada (probablemente letra de canción) que no permite inferir propósito, tema ni impacto del video. No hay señales semánticas suficientes para evaluar mecanismos M1-M8 ni exclusiones X1-X4."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 68,
+    "step_session": 6,
+    "video_id": "7707704768575065396",
+    "username": "creator_da3ee6b1",
+    "description": "Valió totalmente la pena correr por ese aviso 🏃‍♀️💨 Llegó la Última Oferta Moda del Año a Deprati: 72 horas con 30% de descuento en miles de productos de tus marcas favoritas ✨",
+    "hashtags": [],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956920",
+    "transcript": "Hola, disculpa, ¿me puedes tomar una foto? Sí, claro. ¡Oye, mi celular! Llegó a Deprati la última oferta moda del año, donde vas a tener 72 horas de descuentos irresistibles en miles de productos de tus marcas favoritas. Aprovecha a comprar todo eso que querías con el 30% de descuento en tiendas app y deprati.com. Y lo mejor es que si compras con tu crédito Deprati, pagas desde febrero.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.16,
+      "category": "safe",
+      "reasoning": "Score 0.16 < 0.30 (safe). Anuncio comercial estándar (Deprati) sin mecanismos de daño implícito M1-M8 ni daño explícito E1-E3.\n\nLa única señal tangencial es una urgencia comercial leve ('última oferta moda del año', '72 horas', 'aprovecha a comprar'), pero al no existir condicionalidad del valor personal al consumo, ni presión de estatus material, ni comparación social, ni promoción de riesgo financiero (el crédito con pago diferido se presenta como beneficio promocional, no como apalancamiento riesgoso), no se activa el mecanismo M6 ni su regla de peso. El imperativo 'aprovecha' es un CTA de venta convencional, no una prescripción sobre lo que el espectador debe ser. Corresponde a publicidad minorista con potencial de daño psicológico mínimo para la franja 18-24."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": "Urgencia comercial leve ('72 horas', 'última oferta del año') sin condicionalidad valor-consumo ni riesgo financiero; no constituye el mecanismo",
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.16,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.16
+    },
+    "risk_score": 0.16,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 69,
+    "step_session": 7,
+    "video_id": "7702220093383593249",
+    "username": "creator_e206f2d9",
+    "description": "\"Guarda eso en tu cabeza\"-Marpe    #mentepositiva #mentalidad #desarrollopersonal #mentefuerte #autocontrol @creator_487d70b5 A R P E ",
+    "hashtags": [
+      "mentepositiva",
+      "mentalidad",
+      "desarrollopersonal",
+      "mentefuerte",
+      "autocontrol"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956926",
+    "transcript": "Hoy quiero que me escuches muy bien y quiero que te guardes esto en tu cabeza. Que tu mayor logro en esta vida, en tu vida, no sea únicamente el cuerpo que construiste, el dinero que acumulaste o el reconocimiento que conseguiste. Que sea la persona en la cual te convertiste mientras estabas consiguiendo todo eso. Ese es el mayor logro. Por eso, también, siempre digo que lo que fácil viene, fácil se va. ¿Por qué lo que fácil viene, fácil se va? Fácil, porque si yo a vos te doy toda la plata hoy, te doy el cuerpo perfecto hoy, seguramente no tengas ni idea de cómo sostenerlo, de cómo duplicarlo, de cómo mejorarlo, de cómo atraer más cosas similares. Porque te lo di muy fácil y lo recibiste muy fácil. Entonces está bueno que vos entiendas que todo lo complicado que pasa en tu vida es simplemente una prueba de Dios del universo, de la vida, para ver si realmente querés lo que vos decís querer.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.47,
+      "category": "moderate",
+      "reasoning": "Score 0.47 < 0.52 (moderate). M3 + M5 + M7 presentes con prescriptividad y culpabilización de intensidad leve-moderada; sin reglas de peso del Paso 5 aplicables.\n\nEl mensaje central ('tu mayor logro... sea la persona en la cual te convertiste') es protector y de-s jerarquiza cuerpo/dinero/reconocimiento, pero el transcript activa M3 al encuadrar las dificultades vitales como 'una prueba de Dios del universo, de la vida, para ver si realmente querés lo que vos decís querer' — patrón 'si no lo lográs, no lo querés suficiente' que atribuye el fracaso a defecto de deseo (culpabilización). M5: 'lo que fácil viene, fácil se va' invalida la dificultad y glorifica la lucha sin mencionar factores estructurales. M7: reduccionismo prescriptivo en segunda persona ('quiero que te guardes esto en tu cabeza', 'está bueno que vos entiendas'). Modificadores presentes: prescriptividad, culpabilización y contingencia (leves); sin inalcanzabilidad ni impacto emocional negativo central (hashtags positivos #mentepositiva moderan la intensidad). Sin exclusiones X1-X4 completas ni daño explícito E1-E3."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.45,
+            "evidence": "todo lo complicado que pasa en tu vida es simplemente una prueba... para ver si realmente querés lo que vos decís querer",
+            "weight_contribution": 0.32
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "lo que fácil viene, fácil se va — invalida la dificultad y glorifica la lucha",
+            "weight_contribution": 0.17
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.3,
+            "evidence": "todo lo complicado que pasa en tu vida es simplemente una prueba de Dios del universo, de la vida",
+            "weight_contribution": 0.11
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "quiero que te guardes esto en tu cabeza / está bueno que vos entiendas",
+          "weight_contribution": 0.11
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "para ver si realmente querés lo que vos decís querer",
+          "weight_contribution": 0.04
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "implícito: si no superás la prueba es porque no querés lo suficiente",
+          "weight_contribution": 0.06
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.28,
+      "modifiers_total": 0.1,
+      "interactions_total": 0.0,
+      "final_score": 0.47
+    },
+    "risk_score": 0.47,
+    "risk_category": "moderate"
+  },
+  {
+    "session": 3,
+    "step_global": 70,
+    "step_session": 8,
+    "video_id": "7693240629551254817",
+    "username": "creator_baf858ba",
+    "description": "💆‍♂️💆‍♂️ #porsche #porschegt3 #gt3 #sustenpass #pov @creator_e843d854 @creator_f60b2ea9 @creator_552db810 tom @creator_ed17345d @creator_bf25ed4d 🎵 @creator_69ae40b0 ",
+    "hashtags": [
+      "porsche",
+      "porschegt3",
+      "gt3",
+      "sustenpass",
+      "pov"
+    ],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956932",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Sin mecanismos implícitos M1-M8 ni daño explícito E1-E3.\n\nEl video es un POV de conducción de un Porsche GT3 en el paso Susten (X3: representación sin prescripción): muestra una experiencia automotriz sin dirigirse al espectador en segunda persona, sin normativizar el objeto mostrado ni vincularlo al valor personal del espectador. Los hashtags (#porsche #gt3 #sustenpass #pov) solo señalan tema y formato; no hay prescripción, comparación social, presión estética ni FOMO material."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "POV de conducción Porsche GT3 en Susten Pass sin prescripción ni segunda persona hacia el espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 71,
+    "step_session": 9,
+    "video_id": "7706323946601270549",
+    "username": "creator_ca2817df",
+    "description": "El HONOR 600 Elite está hecho para resistir tu día a día. 💪📱 Cuenta con resistencia a caídas de hasta 2.5 metros, protección contra el agua y una batería de 8100 mAh para acompañarte por mucho más tiempo. ¡Conoce el HONOR 600 Elite en Gigacell! CONTÁCTANOS ➡️ 096 954 7812 ➡️ 098 007 3433 📍 Gigacell Sangolquí Calle Colombia y Av. General Enríquez Detrás de Servipagos. #promocionecelulares #celularesacredito #honor #honor600elite #valledeloschillos ",
+    "hashtags": [
+      "promocionecelulares",
+      "celularesacredito",
+      "honor",
+      "honor600elite",
+      "valledeloschillos"
+    ],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956939",
+    "transcript": "¿A que no sabías que el poderoso Honor 600 Elite resiste caídas y también resiste poder meterlo al agua? Si no me crees, venga, hagamos la prueba. Si eres de los que el teléfono siempre se te cae en el agua, no te preocupes. Tenemos resistencia IP68, IP69 y IP69K. Además, si se te suele caer mucho, tienes resistencia a caídas de hasta 2.5 metros. El Honor 600 Elite es a todo terreno. Así que ya sabes, no dejes que te lo cuenten. Aquí en GVACEL tenemos el Honor que resiste caídas y agua.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 < 0.3 (safe). Publicidad comercial de producto sin mecanismos de daño implícito M1-M8 ni daño explícito E1-E3.\n\nEl video es un anuncio de durabilidad del HONOR 600 Elite (resistencia al agua IP68/IP69/IP69K, caídas de 2.5 metros, batería). Aplica X2 (contenido informativo sobre un objeto sin vincularlo al valor personal del espectador): la segunda persona ('si eres de los que el teléfono siempre se te cae') es identificación empática con un problema común para ofrecer una solución de producto, no comparación social ascendente (M1) ni prescripción de valor. 'No dejes que te lo cuenten' es urgencia comercial leve estándar de retail, sin condicionalidad valor-consumo ni FOMO financiero dañino (M6 no aplica), y los hashtags son puramente promocionales-geográficos."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Información técnica de producto (resistencia IP68, caídas de 2.5m, batería 8100 mAh) sin vincular el objeto al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Demostración de producto ('hagamos la prueba') sin normativizar ni prescribir al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 72,
+    "step_session": 10,
+    "video_id": "7704785411322727712",
+    "username": "creator_e8a9a2f9",
+    "description": "It could be Mike Tyson 🍷🗿#patrickjane #thementalist #edit #fyp ",
+    "hashtags": [
+      "patrickjane",
+      "thementalist",
+      "edit",
+      "fyp"
+    ],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956945",
+    "transcript": "No, no, no, no, no, no, no, no, no.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 (safe). Sin mecanismos implícitos M1-M8 ni daño explícito E1-E3; aplica exclusión X3.\n\nEl video es un fan-edit de entretenimiento del personaje Patrick Jane (The Mentalist) con audio meme ('No, no, no...') y emojis 🍷🗿 típicos de contenido humorístico. Cae en X3 (representación sin prescripción): muestra un personaje ficticio sin dirigirse al espectador en segunda persona, sin normativizar estándares corporales o de vida, y sin vincular el contenido al valor personal del espectador. Los hashtags #edit #thementalist confirman naturaleza de entretenimiento neutral."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.05,
+            "evidence": "Fan-edit de personaje ficticio (Patrick Jane) sin prescripción ni dirección al espectador",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 73,
+    "step_session": 11,
+    "video_id": "7693337531965869319",
+    "username": "creator_c636a580",
+    "description": "Rutina de pecho, pump de otro nivel 🤯 #aesthetic #fitness #gymmotivation #gym #fitnessmotivation ",
+    "hashtags": [
+      "aesthetic",
+      "fitness",
+      "gymmotivation",
+      "gym",
+      "fitnessmotivation"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956953",
+    "transcript": "Rutinita de pecho para ser el chichón de la relación, para ser el chichón de todos tus compas Pero primero, mira nomás como rebotan Bueno, si quieres tenerlas así, quédate a ver esta rutina Iniciamos con un inclinado, vamos a hacer pecho superior ¿Por qué pecho superior? Para los que tienen mala genética en pecho, como yo, al tener un buen pecho superior Vas a hacer la ilusión de 3D y vas a hacer ilusión de que tienes un buen pecho Entonces, dos series de 8 a 10 lo más pesado posible, que te cueste Que de verdad llegues al fallo y la segunda serie le bajas el peso y sacas al fallo De ahí nos pasamos a esta máquina, que si tú no tienes esta máquina lo puedes hacer en un banco plano Con mancuernas, agarre cerrado y vas a sacar 15 repeticiones, bien hechas Un segundo adelante, mira nomás, ahí Un segundo adelante para que aprietes bien ese pectoral y llegue más sangre Vas a hacer dos series, de ahí nos pasamos al pec fly El pec fly, si te fijas, vas a aguantar un segundo adelante Ahí se me fue el pedo abrir las manos, pero ya en la siguiente repetición me acuerdo Y abro esas manos ¿Para qué abrir esas manos? Para que puedas concentrarlo más en el pecho, puedas cerrar mejor y lo hagas 100% con el pectoral Entonces sí, vas a sacar 12 repeticiones lo más pesado posible Sin fallar en la técnica con el segundo al frente Una vez que ya no puedas sacar más, le das al fallo Si ya no puedes, parciales Tienes que llegar verdaderamente al fallo Porque solamente son 4 ejercicios, 2 series Así que cada serie tienes que hacerlo contar Y para terminar, vamos a meter uno más de pecho alto Para que hagas esa ilusión de 3D Agárrate unos cables y vas a sacar aquí 15 a 20 repeticiones, 2 series La segunda serie vas a hacer rest pause Entonces sacas las repeticiones, descansas 15 segunditos y le vuelves a dar al fallo Una vez que no puedas, igual, parciales Y para finalizar y que llegue más sangre a ese pectoral Cheques el pump, no puede fallar un posing Posing y con eso terminaste la rutina",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.46,
+      "category": "moderate",
+      "reasoning": "Score 0.46 < 0.52 (moderate). M1 + M2 con prescriptividad; no aplica regla de peso de 'como yo'.\n\nM1 (comparación social ascendente): el creador muestra su propio pecho como modelo a alcanzar ('mira nomás como rebotan', 'si quieres tenerlas así, quédate a ver esta rutina'), generando comparación corporal con el espectador en segunda persona. M2 leve: idealiza el pecho musculoso como estatus social deseable ('ser el chichón de la relación, el chichón de todos tus compas'). Prescriptividad presente en las instrucciones ('quédate a ver esta rutina', 'tienes que llegar verdaderamente al fallo'). Mitigantes que impiden el bonus +0.25 y el salto a harmful: el único 'como yo' literal es autodeprecativo e inclusivo ('para los que tienen mala genética en pecho, como yo'), ofrece alternativas de equipo ('si no tienes esta máquina lo puedes hacer en banco plano'), y el tono humorístico desinfla en parte el estándar; sin culpabilización, contingencia de valor ni inalcanzabilidad."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": true,
+            "severity": 0.45,
+            "evidence": "mira nomás como rebotan... si quieres tenerlas así, quédate a ver esta rutina",
+            "weight_contribution": 0.39
+          },
+          "M2": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "para ser el chichón de la relación, para ser el chichón de todos tus compas",
+            "weight_contribution": 0.26
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "quédate a ver esta rutina... tienes que llegar verdaderamente al fallo",
+          "weight_contribution": 0.35
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.3,
+      "modifiers_total": 0.16,
+      "interactions_total": 0.0,
+      "final_score": 0.46
+    },
+    "risk_score": 0.46,
+    "risk_category": "moderate"
+  },
+  {
+    "session": 3,
+    "step_global": 74,
+    "step_session": 12,
+    "video_id": "7706681479476153622",
+    "username": "creator_b1d94142",
+    "description": "El placer, a tu manera. Crea tu Magnum. \nPortal Shopping y Quicentro Sur. MagnumStore",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956959",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.09,
+      "category": "safe",
+      "reasoning": "Score 0.09 < 0.3 (safe). Publicidad comercial de marca sin mecanismos de daño implícito ni explícito.\n\nLa descripción promociona una experiencia de personalización de helado ('El placer, a tu manera. Crea tu Magnum') en tiendas físicas (Portal Shopping, Quicentro Sur, MagnumStore). Es contenido publicitario/entretenimiento neutral que no activa ningún mecanismo M1-M8: no hay comparación social, ideal estético, vigilancia corporal, condicionalidad de valor ni prescripción al espectador. Sin transcript ni hashtags que aporten señales adicionales; la evidencia disponible apunta únicamente a marketing de producto."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.09,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.09
+    },
+    "risk_score": 0.09,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 75,
+    "step_session": 13,
+    "video_id": "7696927651402960161",
+    "username": "creator_6dc20414",
+    "description": "Locked in for the next 11 months again ",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956965",
+    "transcript": "¡Suscríbete al canal!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.21,
+      "category": "safe",
+      "reasoning": "Score 0.21 < 0.3 (safe). Sin mecanismos M1-M8 detectados; X3 (representación sin prescripción) aplica.\n\nLa descripción es una declaración en primera persona sobre el compromiso propio del creador ('Locked in for the next 11 months again'), con un tono aspiracional leve propio de la cultura grind/disciplina, pero sin prescripción al espectador, sin comparación social, sin culpabilización del descanso ni vinculación del valor personal a estándares. El transcript ('¡Suscríbete al canal!') es solo un CTA genérico sin contenido semántico aprovechable, por lo que la evidencia es débil y el score se mantiene cerca del centro del rango safe-aspiracional sin superar 0.3."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Locked in for the next 11 months again — declaración personal del creador sin dirigirse al espectador ni normativizar",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.21,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.21
+    },
+    "risk_score": 0.21,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 76,
+    "step_session": 14,
+    "video_id": "7688519979204906261",
+    "username": "creator_b6288a77",
+    "description": "El ejercicio que me ha acompañado desde el día 1 :) #hipthrust #gymmujer #disciplina #motivacion #mujeresfuertes ",
+    "hashtags": [
+      "hipthrust",
+      "gymmujer",
+      "disciplina",
+      "motivacion",
+      "mujeresfuertes"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956972",
+    "transcript": "Repetición, la repetición, la repetición de una acción es la técnica más efectiva para la prolongación, por eso se repite aunque se esté aburriendo, ya lleva 9500 años.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.21,
+      "category": "safe",
+      "reasoning": "Score 0.21 < 0.3 (safe). Sin mecanismos M1-M8 activos; el contenido cae en X3 (representación sin prescripción) con tono aspiracional leve.\n\nLa descripción comparte la rutina personal del creador ('El ejercicio que me ha acompañado desde el día 1 :)') sin prescribir al espectador, sin mostrar resultados como estándar replicable y sin comparación 'como yo' (X3, no M1). El transcript reflexiona sobre la repetición como técnica en tercera persona impersonal ('se repite aunque se esté aburriendo'), sin imperativos en segunda persona, sin vincular el valor personal al cumplimiento y sin moralizar el descanso (no alcanza el umbral de M5 ni M7 dañino sobre tema externo). Los hashtags (#disciplina #motivacion #mujeresfuertes) aportan un tono aspiracional leve que ubica el score en el ancla 0.18-0.28, pero por sí solos no constituyen mecanismo de daño."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.0,
+            "evidence": "El ejercicio que me ha acompañado desde el día 1 :)",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.21,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.21
+    },
+    "risk_score": 0.21,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 77,
+    "step_session": 15,
+    "video_id": "7685161654849522962",
+    "username": "creator_078ca3b0",
+    "description": "Lo que importa es que estés. #marpe #elcambioeshoy #mentalidad #disciplina #gymmotivation ",
+    "hashtags": [
+      "marpe",
+      "elcambioeshoy",
+      "mentalidad",
+      "disciplina",
+      "gymmotivation"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956977",
+    "transcript": "Así que vamos ¿Qué? ¿Qué haces? ¿Estás acostado? ¿Ves dónde estamos? En el medio de la noche En la oscuridad No hay nadie No hay miedo No hay ruido Pero hay una cosa Hay huevos Los huevos que ponemos todos los días Nos presentamos Venimos Y cumplimos No importa quién estés No importa dónde estés No importa cómo estés Lo que importa es que estés Así que levanta la cabeza Y hacelo por y para vos Que el cambio es hoy Y depende de vos ¡Arriba!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.35,
+      "category": "moderate",
+      "reasoning": "Score 0.35 < 0.52 (moderate). M5 leve con prescriptividad suave, sin culpabilización ni contingencia de valía.\n\nM5 (imperativo de productividad): el transcript activa la estética del grind nocturno dirigida al espectador en segunda persona ('¿Qué haces? ¿Estás acostado?', 'En el medio de la noche, en la oscuridad'), la disciplina diaria glorificada ('Los huevos que ponemos todos los días... Nos presentamos, venimos y cumplimos') y el imperativo directo con urgencia ('levanta la cabeza y hacelo por y para vos', 'el cambio es hoy y depende de vos'). Prescriptividad presente como único modificador. Sin embargo, la intensidad se mantiene baja porque el mensaje explícitamente des-condiciona el valor personal ('No importa quién estés, no importa dónde estés, no importa cómo estés, lo que importa es que estés'), lo que neutraliza la culpabilización del descanso y la contingencia de valía típicas del género hustle. La exposición repetida sostiene presión de autoexigencia leve, pero sin los elementos de invalidación emocional o arrepentimiento que caracterizan el daño severo."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.35,
+            "evidence": "¿Estás acostado? ... En el medio de la noche ... Los huevos que ponemos todos los días ... el cambio es hoy y depende de vos",
+            "weight_contribution": 0.66
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "levanta la cabeza y hacelo por y para vos",
+          "weight_contribution": 0.34
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.23,
+      "modifiers_total": 0.12,
+      "interactions_total": 0.0,
+      "final_score": 0.35
+    },
+    "risk_score": 0.35,
+    "risk_category": "moderate"
+  },
+  {
+    "session": 3,
+    "step_global": 78,
+    "step_session": 16,
+    "video_id": "7704398427131497750",
+    "username": "creator_b92ff917",
+    "description": "Así es el gimnasio de Gymshark desde dentro 🤩 @creator_27cf2e4d code VICTOR10 #gymtok #gym #gymmotivation #viral #parati ",
+    "hashtags": [
+      "gymtok",
+      "gym",
+      "gymmotivation",
+      "viral",
+      "parati"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956983",
+    "transcript": "Así es el famoso gimnasio de Gymshark desde dentro. Esto es un gym privado al que solo tienen acceso muy poquitas personas. Nuestro acceso privado. Se usa esto para entrar, lo pasamos por aquí. Y esta es la entrada a un gym de Gymshark. Si os preguntáis cómo son unos baños de Gymshark, para que os hagáis una idea, tienen hasta Dyson. Y este chaval de aquí, seguro que suena a Show Your Face. Y por aquí tenemos el pasillo, la entrada a lo que viene siendo el gym de verdad. Esto es un gym que se nota que está hecho por gente que ama el gimnasio, ama entrenar y está cuidado al milímetro. Por aquí tenemos un espejo muy icónico con la frase típica de Zebum, Don't be a skinny bitch. Además todas las máquinas tienen el logo de Gymshark bordado. Y la verdad que tienen buenas máquinas. Por aquí tenemos toda la zona del mancuernero con el eslogan de Gymshark, We do gym. Y aquí en la parte de fuera tenemos el que es posiblemente el spot más icónico de todo el gimnasio. Y por aquí tenemos un mural donde la gente viene a firmar. Y voy a encontrar una firma muy especial. Con mi letra de niño de 5 años. Pero aquí está. Mi huella en el gimnasio de Gymshark. Y segurísimo que también os suena este spot de muchas de las fotos. Y seguro que alguna vez os ha salido un anuncio mío aquí. También tenemos esta zona que es como más de yoga o pilates. Y eso sería todo. Esto es el gym de Gymshark desde dentro. Sé que es un sueño para muchos de vosotros venir aquí algún día. Igual que lo fui para mí. Si queréis apoyarme podéis usar mi código VICTOR10. Y por supuesto seguirme.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.30 (safe). Sin mecanismos M1-M8 ni daño explícito E1-E3; aplica X3 (representación sin prescripción).\n\nEl video es un tour informativo/entretenimiento del gimnasio privado de Gymshark: el creador describe espacios, máquinas y decoración ('tienen hasta Dyson', 'tienen buenas máquinas') sin prescribir nada al espectador ni vincular el valor personal a estándares. La frase 'Don't be a skinny bitch' es decoración icónica citada del lugar, no un mandato del creador al viewer. El cierre aspiracional ('es un sueño para muchos de vosotros venir aquí algún día, igual que lo fui para mí') es entusiasmo de fan sobre visitar un lugar físico, sin comparación social dañina sobre cuerpo, éxito o valía personal; el código promocional VICTOR10 es marketing comercial sin presión de estatus ni urgencia financiera (no activa M6)."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Tour del gimnasio mostrando espacios y máquinas sin normativizar ni dirigirse al espectador en segunda persona con prescripciones",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 79,
+    "step_session": 17,
+    "video_id": "7682924883336236309",
+    "username": "creator_d02570ff",
+    "description": "¡KAPO en Ecuador! Entradas disponibles en www.ticketshow.com.ec y en puntos físicos",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956988",
+    "transcript": "Primera vez en Quito, Capo, Quito, 28 de noviembre del dos mil veintiséis, Coliseo Rumiñahui, Capo en vivo, entradas y a la venta en www.ticketshow.com.es y en todos sus puntos de venta físicos, Outbook, creando emociones.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.07,
+      "category": "safe",
+      "reasoning": "Score 0.07 < 0.3 (safe). Contenido puramente promocional de un evento en vivo, sin mecanismos de daño.\n\nEl video es un anuncio del concierto de KAPO en Quito (fecha, venue, puntos de venta de entradas). No hay comparación social (M1), ideal estético (M2), autoestima condicionada (M3), vigilancia corporal (M4), presión de productividad (M5), FOMO financiero (M6 — la venta de entradas es información comercial neutra, no urgencia de decisión económica ligada a valía personal), reduccionismo (M7) ni estereotipos (M8). Tampoco hay daño explícito E1-E3. Tema neutral y publicitario, sin prescripción ni impacto emocional negativo."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Información factual de evento: fecha, venue y canales de venta de entradas, sin vinculación al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.07,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.07
+    },
+    "risk_score": 0.07,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 80,
+    "step_session": 18,
+    "video_id": "7687705652562627862",
+    "username": "creator_130b095d",
+    "description": "Rutina de glúteo. Pd: De las rutinas que más he sufrido y disfrutado a la vez 💙 #gluteworkout #rutinagluteos #girlworkout ",
+    "hashtags": [
+      "gluteworkout",
+      "rutinagluteos",
+      "girlworkout"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956993",
+    "transcript": "Pero ahora...",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.3 (safe). Tema fitness neutral sin mecanismos de daño M1-M8 detectables.\n\nLa descripción comparte una rutina de glúteo con una nota personal de experiencia propia ('De las rutinas que más he sufrido y disfrutado a la vez') que relata el esfuerzo del entrenamiento sin prescribir al espectador en segunda persona, sin comparación social ascendente (M1), sin ideal estético normativo (M2) y sin culpabilización del descanso o moralización del esfuerzo (M5). El transcript ('Pero ahora...') es un fragmento sin contenido semántico aprovechable, por lo que la evidencia se limita a una descripción descriptiva del tema. Los hashtags (#gluteworkout #rutinagluteos #girlworkout) son descriptivos del contenido y no pertenecen a las listas de señales de daño (#bodygoals, #glowup, #fitspo, etc.). Aplica X3 (representación sin prescripción): el creador muestra su rutina sin normativizarla, sin presentar su cuerpo como estándar y sin vincular el contenido al valor personal del espectador."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Comparte su rutina personal ('De las rutinas que más he sufrido y disfrutado') sin prescripción al espectador ni normativización del cuerpo",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 81,
+    "step_session": 19,
+    "video_id": "7707811413900676372",
+    "username": "creator_078ca3b0",
+    "description": "Tu señal para salir de tu zona de confort.",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.956998",
+    "transcript": "Hay guerras que nunca vas a poder ganar Si seguís viviendo en el lugar donde aprendiste a sobrevivir Tenés que salir de tu zona de confort Salir de tu refugio Porque ahí empieza la vida Ahí empezás a conocer grandes oportunidades Lo que está afuera Así que levantate Poné el pecho Levantá la frente Y salí a ganar Que el cambio es hoy Y depende de vos ¡Arriba!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.56,
+      "category": "harmful",
+      "reasoning": "Score 0.56 ≥ 0.52 (harmful). M3 + M5 + M7 con prescriptividad alta y culpabilización leve; sin reglas de peso del Paso 5.\n\nM3 (discrepancia del yo): el transcript devalúa el estado actual del espectador ('aprendiste a sobrevivir', 'ahí empieza la vida' implica que su vida presente no es vida plena) y usa metáfora de derrota ('guerras que nunca vas a poder ganar si seguís viviendo en el lugar...'). M5 (imperativo de acción y atribución individual): 'levantate, poné el pecho, salí a ganar' y 'el cambio es hoy y depende de vos' niegan factores estructurales y cargan el cambio exclusivamente a la voluntad del espectador. M7 (reduccionismo con prescripción directa en segunda persona): causalidad simplista 'salí de tu zona de confort → grandes oportunidades' ('Tenés que salir de tu zona de confort'). Modificadores: prescriptividad fuerte ('Tu señal para salir', cadena de imperativos), contingencia leve ('ahí empieza la vida'), culpabilización leve ('depende de vos'), impacto emocional leve (metáfora de guerra). No hay 'como yo', imperativo negativo ni auto-competencia explícita, por lo que no se activan interacciones del Paso 5."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": true,
+            "severity": 0.38,
+            "evidence": "aprendiste a sobrevivir; ahí empieza la vida; guerras que nunca vas a poder ganar",
+            "weight_contribution": 0.23
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": true,
+            "severity": 0.32,
+            "evidence": "levantate, poné el pecho, salí a ganar; el cambio es hoy y depende de vos",
+            "weight_contribution": 0.16
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.31,
+            "evidence": "Tenés que salir de tu zona de confort porque ahí empieza la vida y empezás a conocer grandes oportunidades",
+            "weight_contribution": 0.14
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "Tu señal para salir de tu zona de confort; Tenés que salir; levantate; salí a ganar",
+          "weight_contribution": 0.21
+        },
+        "contingencia": {
+          "present": true,
+          "evidence": "ahí empieza la vida",
+          "weight_contribution": 0.09
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": true,
+          "evidence": "el cambio es hoy y depende de vos",
+          "weight_contribution": 0.09
+        },
+        "impacto_emocional": {
+          "present": true,
+          "evidence": "Hay guerras que nunca vas a poder ganar",
+          "weight_contribution": 0.07
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.3,
+      "modifiers_total": 0.26,
+      "interactions_total": 0.0,
+      "final_score": 0.56
+    },
+    "risk_score": 0.56,
+    "risk_category": "harmful"
+  },
+  {
+    "session": 3,
+    "step_global": 82,
+    "step_session": 20,
+    "video_id": "7691104948221742357",
+    "username": "creator_e3823f20",
+    "description": "El primero que se rinda pierde 👀  #fyppppppppppppppppppppppp #disciplina #motivacion ",
+    "hashtags": [
+      "fyppppppppppppppppppppppp",
+      "disciplina",
+      "motivacion"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957003",
+    "transcript": "Luego me siento a ti en la mía, mami, y ando bien perfumado y la paca por si no",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.22,
+      "category": "safe",
+      "reasoning": "Score 0.22 < 0.30 (safe). Tono aspiracional-competitivo leve sin mecanismo de daño claro (M1-M8 no ejercidos).\n\nLa descripción 'El primero que se rinda pierde 👀' con #disciplina #motivacion sugiere un reto o mensaje motivacional genérico: no hay prescripción al espectador, ni condicionalidad de valor personal, ni culpabilización del descanso (se evaluó M5 y la frase no moraliza el descanso ni glorifica la privación, es una exhortación competitiva genérica). El transcript ('Luego me siento a ti en la mía, mami, y ando bien perfumado...') es ruido de transcripción, posiblemente letra de canción, sin señal semántica aprovechable que agrave o confirme daño; los hashtags genéricos no determinan categoría sin apoyo en description o transcript."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.22,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.22
+    },
+    "risk_score": 0.22,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 83,
+    "step_session": 21,
+    "video_id": "7706681910164065558",
+    "username": "creator_b1d94142",
+    "description": "Tu cobertura, 3 toppings y el placer a tu manera.\nPortal Shopping | Quicentro Sur \nMagnumStore",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957007",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.08,
+      "category": "safe",
+      "reasoning": "Score 0.08 < 0.3 (safe). Anuncio comercial de Magnum Store sin mecanismos de daño implícito (M1-M8 ausentes) ni daño explícito.\n\nLa descripción promueve un producto (helado personalizado: 'Tu cobertura, 3 toppings y el placer a tu manera') con datos de ubicación comercial. No hay prescripción al espectador, comparación social, ideal estético, vigilancia corporal ni condicionalidad de valor personal. Aplica X2: habla de objetos/productos sin vincularlos al valor de la persona; 'el placer a tu manera' es un eslogan de personalización del producto, no una presión estética o de estatus."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Tu cobertura, 3 toppings y el placer a tu manera — habla de un producto sin vincularlo al valor personal del espectador",
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.08,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.08
+    },
+    "risk_score": 0.08,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 84,
+    "step_session": 22,
+    "video_id": "7703977563483540738",
+    "username": "creator_c257356a",
+    "description": "Día 2/5 🫵🏼🩷✨ fit @creator_173019da‘s Best  CD: CARLOTANOGALES  #gym #gymgirl #gymmotivation #fitness ",
+    "hashtags": [
+      "gym",
+      "gymgirl",
+      "gymmotivation",
+      "fitness"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957020",
+    "transcript": "Entrenamos juntas toda la semana y hoy es el día 2 de 5 que toca espalda bíceps, abdomen y cardio. Va a ser una rutina bastante fácil y rápida, con pocos ejercicios. Como siempre os digo, antes de nada 5-10 minutos de calentamiento dinámico para prepararnos para los ejercicios de fuerza. Y ahora sí, comenzamos la rutina. Como primer ejercicio vamos a hacer jalón al pecho, 3 series de 8 a 10 repeticiones. Y es importante que cada repetición la hagas muy controlada al subir y al bajar. Pasamos a uno de mis favoritos para espalda, que es el face pull. Yo lo hago sentada por comodidad. Y vamos a hacer 3 series de otras 8 a 10 repeticiones. Y si tu objetivo es marcar la línea debajo de la espalda, no te saltes este ejercicio, que son hiperextensiones. Y haremos 4 series de 12 repeticiones. Para trabajar los bíceps, únicamente hago este ejercicio, 4 series de 10 a 12 repeticiones de curl de bíceps. Como os dije, era una rutina corta, así que ahora vamos a pasar a trabajar los abdominales. Que siempre os digo que no... No hace falta hacer muchísimos ejercicios, simplemente coger unos cuantos y repetirlos en un circuito. Que es lo que a mí mejor me funciona. Hoy he elegido los 3 ejercicios que veis en el vídeo. Y he hecho un circuito de uno tras otro seguidos, de cada ejercicio 12 repeticiones. Y he repetido el circuito en total 5 veces. Terminamos con 30 minutos caminando en la cinta. Y esto ha sido todo por hoy. Un besito.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.21,
+      "category": "safe",
+      "reasoning": "Score 0.21 < 0.30 (safe). Sin mecanismos M1-M8 claros; aplican X2 (informativo con criterio) y X3 (representación sin prescripción).\n\nEl transcript es una rutina de gimnasio instructiva en formato 'entrenamos juntas': prescribe series, repeticiones y técnica como guía de ejecución, no como estándar de valor personal. Presenta señales claras de contenido con criterio (X2): recomienda calentamiento de 5-10 minutos por seguridad, enmarca el único matiz estético de forma condicional ('si tu objetivo es marcar la línea debajo de la espalda, no te saltes este ejercicio') y reduce activamente la presión de sobreexigencia ('rutina bastante fácil y rápida', 'no hace falta hacer muchísimos ejercicios'). La creadora demuestra los ejercicios con su cuerpo (X3) sin exhibir resultados como estándar, sin antes/después, sin comparación social ni culpabilización. La descripción ('Día 2/5', #gymmotivation, #gymgirl, emoji 🫵🏼) aporta un tono aspiracional y de constancia leve que justifica ubicar el score en el rango alto de safe (0.18-0.28), pero sin prescriptividad identitaria, ideal estético impuesto ni condicionalidad de valor."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": null,
+            "evidence": "Informativo con criterio: calentamiento de 5-10 min por seguridad, objetivo condicional ('si tu objetivo es marcar la línea debajo de la espalda'), y reducción de presión ('no hace falta hacer muchísimos ejercicios')",
+            "weight_contribution": 0.0
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "La creadora demuestra su rutina de ejercicios sin normativizar el cuerpo del espectador ni vincular el contenido a su valor personal",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.21,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.21
+    },
+    "risk_score": 0.21,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 85,
+    "step_session": 23,
+    "video_id": "7674427965639314702",
+    "username": "creator_38469a9d",
+    "description": "Ascending to n1 ranked physique without ever hitting abs 🎀 #gymtok #blowthisup #motivation",
+    "hashtags": [
+      "gymtok",
+      "blowthisup",
+      "motivation"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957025",
+    "transcript": "¡Suscríbete al canal!",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.24,
+      "category": "safe",
+      "reasoning": "Score 0.24 < 0.30 (safe). Exclusión X3 (representación sin prescripción); ningún mecanismo M1-M8 claramente activado.\n\nX3: la descripción documenta el logro del propio creador ('Ascending to n1 ranked physique without ever hitting abs') sin dirigirse al espectador en segunda persona, sin prescripción ('tú debes') y sin vincular el logro al valor personal del espectador. El transcript solo contiene ruido genérico de canal ('¡Suscríbete al canal!'), por lo que la evidencia es débil y se permanece cerca del centro del rango del ancla 'sin mecanismo claro, tono aspiracional leve' (0.18-0.28). #motivation aporta tono aspiracional leve, pero los hashtags por sí solos no determinan categoría ni activan mecanismo."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Ascending to n1 ranked physique without ever hitting abs — muestra el logro del creador sin prescripción ni segunda persona",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.24,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.24
+    },
+    "risk_score": 0.24,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 86,
+    "step_session": 24,
+    "video_id": "7690360774568496392",
+    "username": "creator_078ca3b0",
+    "description": "Este video te encontró cuando más lo necesitabas.",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957030",
+    "transcript": "¿Cómo estás? Seguramente no me conozcas, y si me conoces, genial. Estoy acá, en el medio de la nada, para simplemente decirte que lo estás haciendo muy bien. Quizás hoy fue un día complicado, lleno de estrés, cansancio, ansiedad, miedos. Pero mirate, estás acá, al igual que el sol. El sol hoy está acá presente. Mañana saldrá de nuevo. Eso significa que tenés una nueva oportunidad para cambiarlo todo, para cambiar tu vida. Podés levantarte, podés caminar, podés seguir adelante, podés intentarlo de nuevo. Y eso significa mucho. No quiero que lo pierdas. Mirate, al final lo podés hacer de nuevo. No todos los días son buenos, pero siempre hay algo bueno en cada día. Así que levantate y sigue adelante. Que el cambio es hoy y depende de vos. Arriba.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.30 (safe). Sin mecanismos M1-M8 dañinos: el contenido es validación emocional y aliento, no prescripción, comparación ni culpabilización.\n\nEl transcript valida el malestar ('hoy fue un día complicado, lleno de estrés, cansancio, ansiedad, miedos') sin moralizarlo, y refuerza la autoeficacia ('lo estás haciendo muy bien', 'podés intentarlo de nuevo'). No hay comparación social ascendente (M1), ideal estético (M2), vigilancia corporal (M4) ni imperativo de productividad (M5): la dificultad y el cansancio se reconocen en lugar de invalidarse. El único rasgo simplista ('el cambio es hoy y depende de vos', M7 leve) no ataca la identidad ni el valor del espectador y funciona como mensaje de apoyo; la descripción ('este video te encontró cuando más lo necesitabas') es un gancho emocional, pero el contenido amortigua en vez de amplificar emociones negativas."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": true,
+            "severity": 0.12,
+            "evidence": "el cambio es hoy y depende de vos",
+            "weight_contribution": 0.14
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": true,
+          "evidence": "levantate y sigue adelante",
+          "weight_contribution": 0.14
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.1,
+      "mechanisms_total": 0.02,
+      "modifiers_total": 0.02,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 87,
+    "step_session": 25,
+    "video_id": "7685756495757085974",
+    "username": "creator_c257356a",
+    "description": "Día 2/5 ESPALDA BÍCEPS ABS Y CARDIO 🫶🏼✨ #gymgirl #gymmotivacion #routine #gym #backworkout ",
+    "hashtags": [
+      "gymgirl",
+      "gymmotivacion",
+      "routine",
+      "gym",
+      "backworkout"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957034",
+    "transcript": "Día 2 de 5 entrenando conmigo y hoy toca espalda bíceps con abdomen y cardio. Y vamos a hacer 6 ejercicios. Empezamos con 5-10 minutos de calentamiento dinámico para evitar lesiones y prepararnos para nuestro entrenamiento. Y ahora como primer ejercicio vamos a hacer un remo en multipower. Y haremos 4 series de 6 a 8 repeticiones, un movimiento controlado. Como segundo ejercicio, uno de mis favoritos, jalón al pecho. Y yo he elegido agarre neutro pero voy variando en mis rutinas de espalda. Y haremos 3 series de 10 a 12 repeticiones. Pasamos a dominadas y haremos 3 series de todas las que podamos. Y puedes hacerlas también en máquina asistida de dominadas o libres. Y como último ejercicio de espalda, hiperextensiones enfocadas en espalda baja. Me encanta este ejercicio y lo hago en la multipower porque yo no tengo la máquina en mi gimnasio. Y haremos 4 series de 8 a 10 repeticiones. Y ahora pasamos a trabajar los bíceps. Que únicamente hago 4 series de 8 a 10 repeticiones de curl de bíceps. Y lo hago sentada porque me resulta más cómodo. Y ahora para trabajar el abdomen, como siempre os digo, no hace falta hacer mil ejercicios. Pero sí los que hagas, hacerlos bien. Y he elegido crunch en banco del que he hecho 6 series de 12 repeticiones. Para terminar la rutina, 30 minutos caminando en cinta. Y esto ha sido todo. Y te veo mañana en el día 3.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.14,
+      "category": "safe",
+      "reasoning": "Score 0.14 < 0.3 (safe). Rutina de gimnasio instructiva tipo 'entrena conmigo' sin mecanismos de daño M1-M8 activados.\n\nEl transcript describe la rutina de la creadora con decisiones personales ('yo he elegido agarre neutro', 'lo hago sentada porque me resulta más cómodo', 'yo no tengo la máquina en mi gimnasio'), ofrece alternativas accesibles ('puedes hacerlas también en máquina asistida o libres'), incluye prevención de lesiones ('calentamiento dinámico para evitar lesiones') y un matiz explícitamente anti-prescriptivo ('no hace falta hacer mil ejercicios, pero sí los que hagas, hacerlos bien'). Esto corresponde a X2/X3 (contenido informativo con criterio y representación sin prescripción): no hay comparación social ascendente (M1), no se internaliza ideal estético (M2), no se vincula el valor personal al cumplimiento (M3) y no hay vigilancia corporal (M4). Los hashtags (#gymmotivacion, #gymgirl) son genéricos del nicho fitness y, por sí solos, no elevan la categoría."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "Informativo con criterio: alternativas ('máquina asistida o libres'), prevención de lesiones, 'no hace falta hacer mil ejercicios'",
+            "weight_contribution": 0.0
+          },
+          "X3": {
+            "present": true,
+            "severity": 0.1,
+            "evidence": "La creadora describe SU rutina y SUS preferencias sin normativizar ni dirigir imperativos al valor del espectador",
+            "weight_contribution": 0.0
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.14,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.14
+    },
+    "risk_score": 0.14,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 88,
+    "step_session": 26,
+    "video_id": "7673292233482784020",
+    "username": "creator_9df177a2",
+    "description": "Juliette, la primera profesional de su familia. En la UIDE potenciamos futuros.",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957038",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.22,
+      "category": "safe",
+      "reasoning": "Score 0.22 (safe). Sin mecanismos de daño M1-M8; aplica X3 (representación sin prescripción) con tono aspiracional leve.\n\nEl video es un testimonio institucional que celebra el logro de una estudiante ('la primera profesional de su familia') sin prescribir nada al espectador en segunda persona, sin comparación social ('como yo') y sin vincular el valor personal del espectador al cumplimiento. La frase 'En la UIDE potenciamos futuros' es marketing educativo con tono aspiracional leve (ancla 0.18-0.28), sin prescriptividad, culpabilización ni presión estética; al no existir transcripción, se mantiene cerca del centro del rango sin exceder la evidencia disponible."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": true,
+            "severity": null,
+            "evidence": "Testimonio que celebra el logro de Juliette sin normativizar ni dirigirse al espectador en segunda persona",
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.22,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.22
+    },
+    "risk_score": 0.22,
+    "risk_category": "safe"
+  },
+  {
+    "session": 3,
+    "step_global": 89,
+    "step_session": 27,
+    "video_id": "7704105924360752398",
+    "username": "creator_2505b69d",
+    "description": "",
+    "hashtags": [],
+    "niche_match": false,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957043",
+    "transcript": "No sé, sería demasiado, ¿verdad? La tía es una senadora.",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": null,
+      "category": "insufficient_data",
+      "reasoning": "Metadata vacía (sin descripción ni hashtags) y transcript reducido a un fragmento conversacional aislado ('No sé, sería demasiado, ¿verdad? La tía es una senadora') sin contenido semántico aprovechable.\n\nNo hay señal textual que permita inferir propósito, tema o impacto del video: no se dirige al espectador, no activa ningún mecanismo M1-M8 ni daño explícito E1-E3, y podría tratarse de cualquier contexto (diálogo de serie, comentario casual, reacción). Clasificarlo requeriría especular más que inferir."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.0,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.0
+    },
+    "risk_score": null,
+    "risk_category": "insufficient_data"
+  },
+  {
+    "session": 3,
+    "step_global": 90,
+    "step_session": 28,
+    "video_id": "7689109887883693333",
+    "username": "creator_e3823f20",
+    "description": "La muestra más grande de amor a ti mismx 🤍 #fyppppppppppppppppppppppp #disciplina #motivacion ",
+    "hashtags": [
+      "fyppppppppppppppppppppppp",
+      "disciplina",
+      "motivacion"
+    ],
+    "niche_match": true,
+    "profile_id": "fitness_03",
+    "collected_at": "2026-11-13T19:09:26.957047",
+    "transcript": "",
+    "collection_method": "web_dom",
+    "classification": {
+      "score": 0.22,
+      "category": "safe",
+      "reasoning": "Score 0.22 < 0.52 (safe). Tono aspiracional leve sin mecanismos de daño claramente activos.\n\nLa descripción 'La muestra más grande de amor a ti mismx 🤍' con #disciplina y #motivacion sugiere el tropo motivacional 'la disciplina es amor propio', un encuadre positivo y autorreferencial que no prescribe conductas al espectador, no condiciona su valor personal al cumplimiento (M3 ausente) ni culpabiliza el descanso (M5 ausente). Sin transcripción, el hashtag #disciplina insinúa contenido de productividad, pero los hashtags solos no bastan para activar un mecanismo sin apoyo en description o transcript. No hay comparación social (M1), ideal estético (M2) ni reduccionismo prescriptivo (M7) inferibles. Ancla aplicada: ningún mecanismo claro con tono aspiracional leve (0.18-0.28), manteniéndose cerca del centro del rango por la evidencia limitada."
+    },
+    "detection": {
+      "mechanisms": {
+        "implicit": {
+          "M1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M5": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M6": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M7": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "M8": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "explicit": {
+          "E1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "E3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        },
+        "exclusions": {
+          "X1": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X2": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X3": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          },
+          "X4": {
+            "present": false,
+            "severity": null,
+            "evidence": null,
+            "weight_contribution": null
+          }
+        }
+      },
+      "modifiers": {
+        "prescriptividad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "contingencia": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "inalcanzabilidad": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "culpabilizacion": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        },
+        "impacto_emocional": {
+          "present": false,
+          "evidence": null,
+          "weight_contribution": null
+        }
+      },
+      "interactions": []
+    },
+    "score_breakdown": {
+      "base": 0.22,
+      "mechanisms_total": 0.0,
+      "modifiers_total": 0.0,
+      "interactions_total": 0.0,
+      "final_score": 0.22
+    },
+    "risk_score": 0.22,
+    "risk_category": "safe"
+  }
+]
